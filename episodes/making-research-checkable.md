@@ -55,7 +55,7 @@ Which of these is reproduction? Which is replication? Does restricting the inter
 
 1. Reproduction - same data, same method.
 2. Replication using new data. Because the setting also changes (a different city), this can additionally provide evidence about generalizability - one matching result in a new place does not prove the finding holds everywhere, but it is a data point toward that.
-3. This is not reproduction or replication, it is about **openness**. The survey analysis can be reproduced if the documented workflow runs successfully for someone else - that is a reproducibility question. Whether the interview recordings are public is a separate, openness question. An authorized reviewer could still trace the interview analysis using Dr. Torres's coding records and decision notes, even without the recordings becoming public. Restricting some material does not automatically make the rest of the project unreproducible.
+3. This is not reproduction or replication, it is about **openness**. The survey analysis can be reproduced if the documented workflow runs successfully for someone else - that is a reproducibility question. Whether the interview recordings are public is a separate, openness question. An authorized reviewer could trace the interview analysis if adequate source material, coding records, and decision notes are available through an approved access route; the recordings need not become public. Restricting some material does not automatically make the rest of the project unreproducible.
 
 :::
 

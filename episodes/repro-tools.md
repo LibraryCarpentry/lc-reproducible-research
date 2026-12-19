@@ -42,12 +42,12 @@ Using the right tools helps researchers automate tasks, track changes, and make 
 
 ## Sort the stages (~3 min)
 
-Before reading further, try sorting these tasks into the three workflow stages above (data collection and processing / data analysis / writing and reporting): describing what each survey column means, calculating a result from the data, writing up the findings, and keeping a record of changes to a script.
+Before reading further, try sorting these tasks into the three workflow stages above (data collection and processing / data analysis / writing and reporting): describing what each survey column means, calculating a result from the data, writing up the findings, and keeping a record of changes to a script. A task may belong to more than one stage. Explain your choice where stages overlap.
 
 ::: solution
 
 - **Data collection and processing**: describing what each survey column means (this is what a codebook does)
-- **Data analysis**: calculating a result, keeping a record of changes to a script (version control is most often introduced once code exists to track, so it spans analysis and reporting)
+- **Data analysis**: calculating a result. Keeping a record of changes to a script can span stages, depending on whether the script collects, processes, analyzes, or reports data.
 - **Writing and reporting results**: writing up the findings
 
 :::
@@ -64,7 +64,7 @@ Good documentation makes data collection methods clear and reusable, so someone 
 - **Codebooks** – A document that records, for each variable in a dataset, its name, meaning, permitted values, units, and how missing data is coded
 - **Electronic Lab Notebooks (ELNs)** – A digital replacement for a paper lab notebook, used to record experimental procedures, observations, and results in a searchable, shareable form (e.g. Jupyter as a notebook interface, or a dedicated ELN platform like LabArchives)
 
-**Cool Access LA**: recall the project packet from [Making Research Checkable](making-research-checkable.md). A **README and codebook** explain what each survey column means and note which files (the interview recordings) are restricted and why. The codebook entry from that packet: `q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer`. (This is invented teaching data, not a real survey.)
+**Cool Access LA**: recall the project packet from [Making Research Checkable](making-research-checkable.md). A **README and codebook** could explain the survey columns and document which materials are restricted and why; the packet so far includes only one codebook entry, not complete documentation. The codebook entry from that packet: `q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer`. (This is invented teaching data, not a real survey.)
 
 ::: challenge
 
@@ -74,7 +74,7 @@ Looking at the codebook entry above (`99 = no answer`), what would happen if som
 
 ::: solution
 
-It would badly distort any calculation involving that column - averages, totals, or comparisons would be skewed upward by treating "no answer" as "99 days," which isn't a real possible value (there are only 7 days in a week). This is exactly the kind of error a codebook prevents: without it, a second analyst has no way to know 99 is a special code rather than real data.
+Treating "no answer" as "99 days" would inflate totals and averages that include those values and could distort comparisons. There are only 7 days in the period measured, so 99 is not a possible count. An analyst might notice that problem without a codebook, but the codebook explains what 99 actually means and how it should be handled.
 
 :::
 
