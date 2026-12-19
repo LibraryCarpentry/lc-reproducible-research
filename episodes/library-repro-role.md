@@ -22,24 +22,24 @@ exercises: 8
 
 Libraries are well positioned to support reproducible research: many library services that already exist (open access support, research data management, documentation guidance) map directly onto what reproducibility requires. For example, a funder now requiring a **data management plan** (a document describing how a project's data will be organized, stored, and shared) with a documented, shareable dataset is asking for exactly the kind of support research data services already provide for other reasons.
 
-As funders and journals begin to expect not only open but also reproducible research, libraries can expand their support. Librarians work across disciplines and with researchers at all career stages. This makes them key partners in promoting transparency and improving research workflows.
+Existing library work in documentation, research data management, and scholarly communication can be an entry point for reproducibility support. For a particular request, the question is which task the library has agreed to support and who has the expertise, capacity, and authorized access to do it.
 
 ## How Libraries Support Reproducibility
 
-No single librarian is expected to do all of the following, and none of it is off-limits to a librarian who has the skills, authorized access, and service mandate for it. Depending on expertise, access, and capacity, library staff can teach a practice, implement it directly, collaborate with the research team, or bring in a specialist to assess it. Library staff can help by:
+The list below gives examples of possible services, not a checklist for an individual librarian or for every library. No single librarian is expected to do all of it, and none of it is off-limits to a librarian who has the skills, authorized access, and service mandate for it. Depending on expertise, access, and capacity, library staff can teach a practice, implement it directly, collaborate with the research team, or bring in a specialist to assess it. Library staff can help by:
 
 - Raising awareness and offering training on reproducible research (a familiar entry point for many libraries, though designing good training is itself a real skill, not a trivial add-on)
 - Supporting transparent research practices, including documenting methods, sharing data, and explaining analysis steps
 - Helping researchers create clear, consistent documentation for all stages of a project
 - Reviewing a project's documentation and workflow for clarity and completeness, so someone - the researcher's own team, or an appropriately skilled and authorized librarian - can rerun it later
-- Advising on version control tools to track changes in code, data, or manuscripts, at whatever depth local skills support: pointing to a resource, troubleshooting hands-on, or referring to a research computing partner
+- Advising on version control tools to track changes in code, data, or drafts of a research report, at whatever depth local skills support: pointing to a resource, troubleshooting hands-on, or referring to a research computing partner
 - Directly comparing versions of a committed script to identify exactly what changed, or helping restore a documented computing environment from a recorded lockfile - concrete technical tasks some libraries take on themselves, where staff have the tools and training for it
 
 ::: challenge
 
 ## Which service applies? (~4 min)
 
-Dr. Torres, from Cool Access LA in the previous two episodes, emails you: "My interview recordings have to stay in a secure, IRB-approved system for privacy reasons, but my funder is now asking for a **reproducibility statement** (a description of what someone would need in order to check or rerun the work, including any access limits). I have my analysis scripts and some scattered notes, but nothing written up in a way someone else could follow, and I don't know where to start. What would you help me document first, and who would handle any decisions about access?"
+Go back to an earlier point in Cool Access LA, before the team has organized its documentation. Dr. Torres emails you: "My interview recordings have to stay in a secure, IRB-approved system for privacy reasons, but my funder is now asking for a **reproducibility statement** (a description of what someone would need in order to check or rerun the work, including any access limits). I have my analysis scripts and some scattered notes, but nothing written up in a way someone else could follow, and I don't know where to start. What would you help me document first, and who would handle any decisions about access?"
 
 Which of the services listed above would you reach for first? Write your answer as a short three-line note: what you know, what's missing, and the next action - including a specific check that would show whether the improvement helped, who would perform it, and what it would and wouldn't tell you.
 
@@ -57,7 +57,7 @@ Which of the services listed above would you reach for first? Write your answer 
 
 ::: solution
 
-Start by checking the setup instructions and recorded software versions - a missing dependency or an unrecorded version is often the actual cause, and that's a documentation gap you can help close. Where a librarian has the skills, the concrete check is comparing the recorded package versions (e.g. in a lockfile) against what's actually installed on the collaborator's machine, noting exactly which versions differ. That comparison shows whether the *environment* now matches what's recorded - it does not by itself confirm the analysis reproduces; that still needs an actual rerun once the environment is fixed. If rebuilding the environment itself needs expertise beyond what's locally available, refer the researcher to research computing or an appropriate IT partner.
+Start by checking the setup instructions and recorded software versions - a missing dependency or an unrecorded version is often the actual cause, and that's a documentation gap you can help close. Where a librarian has the skills, the concrete check is comparing the recorded package versions (e.g. in a lockfile) against what's actually installed on the collaborator's machine, noting exactly which versions differ. That comparison shows whether the package versions you checked match the record. It does not show that the R version or other computing conditions match, and it does not confirm the analysis reproduces. Those need further checks and a rerun once the setup is fixed. If rebuilding the environment itself needs expertise beyond what's locally available, refer the researcher to research computing or an appropriate IT partner.
 
 :::
 
@@ -69,7 +69,7 @@ Start by checking the setup instructions and recorded software versions - a miss
 
 What is one area where you think libraries can make the biggest difference in supporting reproducible research? Given your own library's staffing and expertise, which of the areas above feel realistic to take on, and which would need new skills or partners?
 
-**Possible answers**: awareness-raising and documentation support are realistic starting points for most libraries since they build on existing reference and instruction skills. How far a library can go with version-control or environment-management tasks varies a lot by staffing - some libraries have people who do this hands-on, others rely on training up existing staff or partnering with a research computing group. Neither is the "correct" level; the point is knowing which one describes your library.
+**Possible answers**: awareness-raising and documentation support are realistic starting points for most libraries since they build on existing reference and instruction skills. How far a library can go with version-control or environment-management tasks varies a lot by staffing - some libraries have people who do this hands-on, others rely on training up existing staff or partnering with a research computing group. Neither is the "correct" level; the point is knowing which one describes your library. A complete answer names one specific task the learner's library could support and gives a reason based on expertise, capacity, or authorized access. Naming a partner or a service boundary is also a good answer when direct support is not available.
 
 :::
 
@@ -109,7 +109,7 @@ flowchart TD
 
 - Libraries are natural partners in supporting open and reproducible research, because much of the required support already exists as library services under other names
 - Library support for reproducibility ranges from familiar entry points (awareness, documentation) to more specialized, technical services (version control, environment comparisons) - which level a given library offers depends on staffing and expertise, not a fixed rule about what librarians do or don't do
-- For each request, agree on a specific check, who can carry it out, and what its result would and would not establish
+- For each request, agree on a specific check, who can carry it out, and what its result would and would not establish. A scoped check does not make the library responsible for the research conclusions
 - Reproducibility support builds on existing library expertise in research data and scholarly communication
 
 :::
