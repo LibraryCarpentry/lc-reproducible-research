@@ -47,13 +47,13 @@ Which of the services listed above would you reach for first? Write your answer 
 
 **What we know**: the interview recordings must stay in the secure, IRB-approved system; the funder wants a reproducibility statement; Dr. Torres already has scripts and notes, but says herself that nothing is written up yet.
 
-**What's missing**: not the underlying materials - she has those - but a documented account of the data processing and analysis steps, organized clearly enough for another approved team member to follow. Start by looking at what her scripts and notes already cover before assuming a gap; the missing piece may be organization and explanation, not content from scratch. "Reproducible" does not require the recordings to leave the secure system or become public - that's an openness question, not a reproducibility one.
+**What's missing**: a documented account of the data processing and analysis steps, organized clearly enough for another approved team member to follow. The email names recordings, scripts, and notes; it does not yet establish whether all the necessary materials are present. Start by looking at what her scripts and notes already cover before assuming a gap; the missing piece may be organization and explanation, not content from scratch. "Reproducible" does not require the recordings to leave the secure system or become public - that's an openness question, not a reproducibility one.
 
 **Next action**: start a documentation and workflow review with Dr. Torres - reading through what she has, then helping her fill in and organize the rest. Once a first version exists, the concrete check is: an authorized member of Dr. Torres's own team retraces one specific claim in the draft report - for example, the interview claim about walking to the library for air conditioning - through its approved excerpt and analytic note, recording where the explanation holds up and where it's still thin. That check shows whether the documentation is followable for *that* claim; it doesn't confirm the survey analysis is reproducible, which would need a separate rerun. Decisions about access to the restricted recordings stay with Dr. Torres's team and their IRB protocol.
 
 :::
 
-**Alternative scenario, same case** (use instead of the one above, not in addition - both fit the same four minutes): Dr. Torres's collaborator can't recreate the software setup needed to rerun the analysis on a new machine. What service or partner would you point them to, and what specific check would confirm whether it's fixed?
+**Alternative scenario, same case** (use instead of the one above, not in addition - both fit the same four minutes): Dr. Torres's collaborator can't recreate the software setup needed to rerun the analysis on a new machine. What service or partner would you point them to, and what specific check would confirm whether it's fixed? Include who would perform the check, what it would show, and what it would still leave untested.
 
 ::: solution
 
@@ -75,7 +75,7 @@ What is one area where you think libraries can make the biggest difference in su
 
 ## Back to the process from the Introduction
 
-Recall the consultation flow from the Introduction: identify what needs checking, find the materials and decisions behind it, plan and attempt a scoped check, and agree a next action - whether the attempt was blocked by a gap or completed. Every exercise in this lesson - the packet-connection and README questions, the Git scenario, the qualitative-auditability question, and the two scenarios above - has been one pass through that same flow.
+Recall the consultation flow from the Introduction: identify what needs checking, find the materials and decisions behind it, plan and attempt a scoped check, and agree a next action - whether the attempt was blocked by a gap or completed. The packet-connection and README questions, the Git scenario, the qualitative-auditability question, and the service-choice scenario practice parts of this process: identifying a gap, proposing an improvement, or planning a check. They do not ask you to perform the checks themselves.
 
 ```mermaid
 flowchart TD
@@ -109,6 +109,7 @@ flowchart TD
 
 - Libraries are natural partners in supporting open and reproducible research, because much of the required support already exists as library services under other names
 - Library support for reproducibility ranges from familiar entry points (awareness, documentation) to more specialized, technical services (version control, environment comparisons) - which level a given library offers depends on staffing and expertise, not a fixed rule about what librarians do or don't do
+- For each request, agree on a specific check, who can carry it out, and what its result would and would not establish
 - Reproducibility support builds on existing library expertise in research data and scholarly communication
 
 :::
