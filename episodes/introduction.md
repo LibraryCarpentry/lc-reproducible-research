@@ -55,7 +55,7 @@ Which of these illustrates openness? Which illustrates reproducibility? Explain 
 
 ::: solution
 
-The public dataset illustrates openness - it's accessible to anyone - but not reproducibility: the package alone doesn't provide enough information for another analyst to reliably repeat the reported analysis. Public access alone doesn't establish reproducibility. The restricted dataset illustrates reproducibility - a colleague successfully reran the documented workflow - without being open, since it isn't publicly accessible. A project can have either property, both, or neither.
+The public dataset illustrates openness, since it's accessible to anyone, but nothing shown demonstrates reproducibility. With no instructions or documented steps, another analyst has little to go on in repeating the reported analysis. Public access alone doesn't establish reproducibility. The restricted dataset illustrates reproducibility - a colleague successfully reran the documented workflow - without being open, since it isn't publicly accessible. A project can have either property, both, or neither.
 
 :::
 
@@ -67,7 +67,7 @@ The public dataset illustrates openness - it's accessible to anyone - but not re
 
 Before we go further: in your own words, why might a funder or journal care whether a study is reproducible?
 
-**Possible answers**: reproducibility lets funders and journals verify that public or grant money produced results that hold up under scrutiny; it protects institutional and publication reputations against retractions; and it lets other researchers build on the work with confidence instead of re-doing it from scratch.
+**Possible answers**: reproducibility lets funders and journals verify that public or grant money produced results that hold up under scrutiny; it can help errors be found and investigated; and it lets other researchers build on the work with confidence instead of re-doing it from scratch. A good answer ties reproducibility to a chance to inspect an analysis, find an error, or trace a result. A successful rerun does not guarantee sound conclusions, so do not accept that as an answer.
 
 :::
 
