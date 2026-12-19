@@ -105,7 +105,7 @@ For each scenario below, decide whether it describes reproducing, replicating, o
 
 Can you provide additional examples of reproducible studies from various disciplines or research types?
 
-**Possible answers**: ask what data and analysis steps stayed the same in each example. If an example uses newly collected data, treat it as a replication under this lesson's definitions, not a reproduction. Learners do not need to know a published study; they can adapt the coin-toss example.
+**Possible answers**: ask what data and analysis steps stayed the same in each example. If an example uses newly collected data, ask whether it answers the same research question with the same analysis steps. If it does, it is a replication attempt, and whether it corroborates the original finding depends on the results. New data alone does not make a replication. Learners do not need to know a published study; they can adapt the coin-toss example.
 
 :::
 
@@ -127,7 +127,7 @@ For this lesson, qualitative transparency means documenting how material was sel
 
 What would you inspect to check a quantitative result, like a survey calculation? What would you inspect to trace a qualitative interpretation, like an analysis of interview transcripts? Discuss in pairs how these two kinds of checking differ.
 
-**Possible answers**: for the survey calculation, inspect the input data, the recorded analysis steps or code, and the computing conditions, then compare the rerun result with the reported result. For the interview interpretation, inspect how material was selected, coded, and interpreted, including the source passages and the reasoning behind the claim. Neither check on its own shows that every conclusion is sound, and a traceable qualitative interpretation need not be the only reasonable one.
+**Possible answers**: for the survey calculation, name the input data, the recorded analysis steps or code, and the computing conditions an authorized analyst would need. That analyst would then compare a rerun result with the reported result. Learners describe this check here; they do not perform it. For the interview interpretation, inspect how material was selected, coded, and interpreted, including the source passages and the reasoning behind the claim. Neither check on its own shows that every conclusion is sound, and a traceable qualitative interpretation need not be the only reasonable one.
 
 :::
 
