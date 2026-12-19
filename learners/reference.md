@@ -8,13 +8,13 @@ Reproducibility
 : Obtaining the same results using the same data and the same analysis steps.
 
 Replicability
-: Achieving similar results with new data.
+: Achieving similar results with new data, using the same analysis steps to answer the same research question.
 
 Generalization
 : Applying results to different contexts or populations.
 
 Verification
-: The process of checking that a study's findings are accurate and free from errors.
+: A check of a specified result, analysis step, or evidence connection. Record what was checked, what the check showed, and what remains untested. A successful check does not establish that the whole study is accurate or free from errors.
 
 Research Integrity
 : Adherence to ethical and professional principles in the conduct of research, which is often supported by practices like reproducibility.
@@ -23,7 +23,7 @@ Open Science
 : The practice of making research outputs (data, code, methods, publications) openly available and accessible so that others can inspect, reuse, and build on them.
 
 Reproducibility Crisis
-: The documented finding across many research fields that a substantial proportion of published results cannot be reproduced or replicated by independent researchers. Also called the replication crisis; the framing itself is debated (see episode 3).
+: The documented finding across many research fields that a substantial proportion of published results cannot be reproduced or replicated by independent researchers. Also called the replication crisis; the framing itself is debated (see the optional discussion in [Making Research Checkable](../episodes/making-research-checkable.md)).
 
 Transparency
 : Making the data, code, and decisions behind a result visible to others, so a reader can trace how conclusions were reached.
@@ -74,7 +74,7 @@ Robust
 : A finding that persists when reasonable, defensible changes are made to the analysis approach - a different but equally valid statistical test, for example. Distinct from reproduced (same data, same method) and replicated (new data, same method).
 
 Active Citation
-: A practice in qualitative research where a claim in a paper links directly to the specific passage of source material that supports it, so a reader can check the evidence without redoing the whole analysis.
+: A practice in qualitative research where a claim in a paper links directly to the specific passage of source material that supports it, with a brief explanation of why the passage supports the claim, so a reader can check the evidence without redoing the whole analysis.
 
 Code Capsule
 : A bundle of code, data, and computing environment packaged together (e.g. via Code Ocean) so someone else can run it without recreating the original setup.
