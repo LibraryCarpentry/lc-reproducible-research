@@ -35,7 +35,7 @@ For example: a researcher who deposits their raw data (their original, unprocess
 Making research reproducible helps:
 
 - Improve the quality and reliability of results
-- Respond to concerns about irreproducible studies in many fields, sometimes referred to as a "reproducibility crisis" (see episode 3 for more on this framing)
+- Respond to concerns about irreproducible studies in many fields, sometimes referred to as a "reproducibility crisis" (see the optional discussion in [Making Research Checkable](making-research-checkable.md) for more on this framing)
 - Support broader changes in research, including global efforts to make science more open
 - Align with funder, journal, and institutional expectations for transparency and rigor
 

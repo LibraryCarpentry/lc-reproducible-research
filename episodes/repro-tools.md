@@ -145,9 +145,9 @@ Whatever the method, tracing a finding means seeing how it connects to its evide
 Once a finding - quantitative or qualitative - is ready to report, the writing tool matters less than what it preserves the connection to:
 
 - **R Markdown** – Combines R code with text, both built on **Markdown**, a lightweight plain-text formatting syntax that converts to HTML, PDF, and other formats
-- **Quarto** – Supports multiple languages; also markdown-based
+- **Quarto** – Supports multiple languages; also Markdown-based
 - **Jupyter Notebooks** – The same Jupyter environment listed as an ELN above, used here for its other common purpose: combining live Python code with results and narrative for a written report
-- **HackMD** – Collaborative markdown editor for co-writing
+- **HackMD** – Collaborative Markdown editor for co-writing
 - **Overleaf** – An online editor for **LaTeX** (a document-preparation system commonly used for polished, technical documents)
 
 **Cool Access LA**: the team codes interview transcripts in **QualCoder** or **Taguette**, then uses **Active Citation**-style annotation - each excerpt paired with a sentence on why it supports the claim - to link specific claims in the final report back to de-identified excerpts, without exposing the full restricted recordings. **Quarto** combines the quantitative survey results and the qualitative interview findings into one report - though assembling the writeup this way doesn't by itself reproduce the reasoning behind the qualitative findings; that traceability comes from the coding scheme and annotations above, not from the writing tool.
