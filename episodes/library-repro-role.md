@@ -20,6 +20,8 @@ exercises: 8
 
 ## Why Libraries?
 
+The Tools episode matched workflow gaps to specific practices. This episode asks how a library can help put those improvements into practice, including who would carry out a check and what it would show.
+
 Libraries are well positioned to support reproducible research: many library services that already exist (open access support, research data management, documentation guidance) map directly onto what reproducibility requires. For example, a funder now requiring a **data management plan** (a document describing how a project's data will be organized, stored, and shared) with a documented, shareable dataset is asking for exactly the kind of support research data services already provide for other reasons.
 
 Existing library work in documentation, research data management, and scholarly communication can be an entry point for reproducibility support. For a particular request, the question is which task the library has agreed to support and who has the expertise, capacity, and authorized access to do it.

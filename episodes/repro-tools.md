@@ -22,6 +22,8 @@ exercises: 23
 
 ## What is a Reproducible Research Workflow?
 
+The previous episode identified time, skills, sharing restrictions, and technical barriers. Here, we will match specific workflow gaps to practices and tools, then explain what each improvement would let someone check.
+
 A research workflow is the sequence of steps a researcher takes to produce outputs like a dataset, an analysis, or a publication.
 
 Reproducibility can be improved in three key areas:
@@ -80,34 +82,6 @@ Treating "no answer" as "99 days" would inflate totals and averages that include
 
 :::
 
-::: challenge
-
-## What would you ask for - and what would you do next? (~6 min)
-
-Dr. Torres's research assistant hands off this note along with the project folder (this is invented teaching material, not a real project):
-
-> Cool Access LA survey analysis. Use `survey.csv` and `analysis.R` to make the chart in the report. Run it in R. Interview recordings are restricted; approved excerpts are included separately.
-
-With a partner:
-
-1. Identify one missing connection between this note and the packet from [Making Research Checkable](making-research-checkable.md) - the same kind of gap the "What connects to what?" question there asked about.
-2. Propose one specific improvement that would close it. If you don't know a fact (like an exact software version), write an explicit placeholder for it ("record the R and package versions used here") rather than inventing one.
-3. Explain what check that improvement would then make possible.
-
-::: solution
-
-1. Missing connection: the note doesn't say which version of `survey.csv` produced the chart, or what software/package versions `analysis.R` needs. (No codebook is mentioned either, but that's covered separately above.)
-2. Improvement: add a line to the project's README naming the exact `survey.csv` version used (e.g. a dated filename or a Git commit reference) and the R and package versions `analysis.R` requires.
-3. What it enables: with that recorded, a second analyst could rerun `analysis.R` against the named data version, in a matching environment, and compare the result to the report's figure - a reproducibility check that the hand-off note alone doesn't currently support. If the interview excerpts matter to the request, the documented access route is the thing to ask for, not the restricted recordings themselves.
-
-**Anticipated misconception** (not yet observed in teaching): learners may suggest asking for the restricted interview recordings directly. Redirect to the documented access route - the reproducibility question here is about the survey analysis; the interview restriction is a separate openness boundary to recognize, not work around.
-
-The [README template](https://data.research.cornell.edu/data-management/sharing/readme/) above is a useful reference for what a complete version of this README would look like once written down.
-
-:::
-
-:::
-
 ## Can Someone Repeat the Analysis Steps?
 
 Tools vary based on the type of research (quantitative vs qualitative). This section covers the quantitative tools; the next covers qualitative coding and annotation, plus the reporting tools both kinds of work eventually pass through.
@@ -130,6 +104,34 @@ The team already uses Git and committed yesterday's working script. Today, Dr. T
 ::: solution
 
 Git. You would compare the current version of the script against yesterday's version to see exactly what changed, and you could recover the earlier version of the script (and re-generate the earlier figure) if needed. This doesn't tell you which figure is scientifically correct - only documentation and re-analysis can establish that - but it does let you inspect and recover the change itself.
+
+:::
+
+:::
+
+::: challenge
+
+## What would you ask for - and what would you do next? (~6 min)
+
+Dr. Torres's research assistant hands off this note along with the project folder (this is invented teaching material, not a real project):
+
+> Cool Access LA survey analysis. Use `survey.csv` and `analysis.R` to make the chart in the report. Run it in R. Interview recordings are restricted; approved excerpts are included separately.
+
+With a partner:
+
+1. Identify one missing connection between this note and the packet from [Making Research Checkable](making-research-checkable.md) - the same kind of gap the "What connects to what?" question there asked about.
+2. Propose one specific improvement that would close it. If you don't know a fact (like an exact software version), write an explicit placeholder for it ("record the R and package versions used here") rather than inventing one.
+3. Explain what check that improvement would then make possible.
+
+::: solution
+
+1. Missing connection: the note doesn't say which version of `survey.csv` produced the chart, or what software/package versions `analysis.R` needs. (No codebook is mentioned either, but that's covered separately above.)
+2. Improvement: add a README entry that identifies the versions of both `survey.csv` and `analysis.R` (e.g. a dated filename or a Git commit reference), the instructions and the R and package versions needed to run the analysis, and the reported figure to compare against. Record unknown details as questions for the team and do not invent them.
+3. What it enables: with that recorded, a second analyst could rerun `analysis.R` against the named data version, in a matching environment, and compare the result to the report's figure - a reproducibility check that the hand-off note alone doesn't currently support. If the interview excerpts matter to the request, the documented access route is the thing to ask for, not the restricted recordings themselves.
+
+**Anticipated misconception** (not yet observed in teaching): learners may suggest asking for the restricted interview recordings directly. Redirect to the documented access route - the reproducibility question here is about the survey analysis; the interview restriction is a separate openness boundary to recognize, not work around.
+
+The [README template](https://data.research.cornell.edu/data-management/sharing/readme/) above is a useful reference for what a complete version of this README would look like once written down.
 
 :::
 
@@ -187,6 +189,8 @@ Any workflow gap, connected to a specific practice and a specific check plus its
 :::
 
 :::
+
+The final episode turns these workflow improvements into service decisions: what check is useful, what its limits are, and who has the expertise and access to carry it out.
 
 ::: keypoints
 

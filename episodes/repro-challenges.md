@@ -82,6 +82,8 @@ First, as a group, list four challenges researchers face in making work reproduc
 
 :::
 
+Next, we will match these challenges to documentation, version-control, and reporting practices, using Cool Access LA to ask what each improvement would let someone check.
+
 ::: keypoints
 
 - Reproducibility improves research quality and benefits both science and individual researchers
