@@ -126,7 +126,7 @@ With a partner:
 ::: solution
 
 1. Missing connection: the note doesn't say which version of `survey.csv` produced the chart, or what software/package versions `analysis.R` needs. (No codebook is mentioned either, but that's covered separately above.)
-2. Improvement: add a line to the project's README naming the exact `survey.csv` version used (e.g. a dated filename or a Git commit reference) and the R and package versions `analysis.R` requires.
+2. Improvement: add a README entry that identifies the versions of both `survey.csv` and `analysis.R` (e.g. a dated filename or a Git commit reference), the instructions and the R and package versions needed to run the analysis, and the reported figure to compare against. Record unknown details as questions for the team and do not invent them.
 3. What it enables: with that recorded, a second analyst could rerun `analysis.R` against the named data version, in a matching environment, and compare the result to the report's figure - a reproducibility check that the hand-off note alone doesn't currently support. If the interview excerpts matter to the request, the documented access route is the thing to ask for, not the restricted recordings themselves.
 
 **Anticipated misconception** (not yet observed in teaching): learners may suggest asking for the restricted interview recordings directly. Redirect to the documented access route - the reproducibility question here is about the survey analysis; the interview restriction is a separate openness boundary to recognize, not work around.
