@@ -22,6 +22,8 @@ exercises: 23
 
 ## What is a Reproducible Research Workflow?
 
+The previous episode identified time, skills, sharing restrictions, and technical barriers. Here, we will match specific workflow gaps to practices and tools, then explain what each improvement would let someone check.
+
 A research workflow is the sequence of steps a researcher takes to produce outputs like a dataset, an analysis, or a publication.
 
 Reproducibility can be improved in three key areas:
@@ -80,6 +82,33 @@ It would badly distort any calculation involving that column - averages, totals,
 
 :::
 
+## Can Someone Repeat the Analysis Steps?
+
+Tools vary based on the type of research (quantitative vs qualitative). This section covers the quantitative tools; the next covers qualitative coding and annotation, plus the reporting tools both kinds of work eventually pass through.
+
+- **R**, **Python** – Programming languages commonly used for data analysis; both let you save your analysis as a **script** (saved computer instructions that can be re-run to repeat a task), so the steps are transparent and repeatable
+- **SPSS Syntax** – A saved set of commands that repeats an analysis in the SPSS statistical software package, playing the same transparency role as an R or Python script
+- **Git** – A version control system that records successive changes to code, text, or data files over time, so any earlier state can be recovered and the history of who changed what is preserved
+- **Code quality tools** – Tools and practices for checking that a calculation behaves as expected, e.g. through automated tests: [The Turing Way: Code Quality](https://the-turing-way.netlify.app/reproducible-research/code-quality.html)
+- **Environment management** – Tools that record the exact software versions and **dependencies** (additional software a project's code needs to run) a project used, so it can be re-run the same way later or on another machine. This is often done with lightweight, language-specific tools such as [renv](https://the-turing-way.netlify.app/reproducible-research/renv/renv-options.html) for R, which records and helps restore the exact versions of R **packages** (reusable, shareable bundles of software code) a project used - or with full containers (e.g. Docker) that package the entire operating environment. renv is not itself a container; it produces something closer to a **lockfile** (a record of the exact dependency versions needed to recreate an environment later).
+- **Code Ocean** – Share "code capsules" (a code capsule bundles your code, data, and computing environment together so someone else can run it without recreating your setup): [https://codeocean.com](https://codeocean.com)
+
+**Cool Access LA**: **Git** tracks changes to the analysis scripts as the team revises them, so an earlier version can always be recovered. **Environment management** (renv) records the exact R package versions used, helping the team recreate the same computing environment for a later rerun.
+
+::: challenge
+
+## A version-control scenario (~4 min)
+
+The team already uses Git and committed yesterday's working script. Today, Dr. Torres's research assistant edited the analysis script and the resulting figure changed; the input data and software environment are unchanged. A collaborator asks what changed and whether yesterday's figure can be recovered. Which tool from this episode would you reach for, and what would you do with it?
+
+::: solution
+
+Git. You would compare the current version of the script against yesterday's version to see exactly what changed, and you could recover the earlier version of the script (and re-generate the earlier figure) if needed. This doesn't tell you which figure is scientifically correct - only documentation and re-analysis can establish that - but it does let you inspect and recover the change itself.
+
+:::
+
+:::
+
 ::: challenge
 
 ## What would you ask for - and what would you do next? (~6 min)
@@ -103,33 +132,6 @@ With a partner:
 **Anticipated misconception** (not yet observed in teaching): learners may suggest asking for the restricted interview recordings directly. Redirect to the documented access route - the reproducibility question here is about the survey analysis; the interview restriction is a separate openness boundary to recognize, not work around.
 
 The [README template](https://data.research.cornell.edu/data-management/sharing/readme/) above is a useful reference for what a complete version of this README would look like once written down.
-
-:::
-
-:::
-
-## Can Someone Repeat the Analysis Steps?
-
-Tools vary based on the type of research (quantitative vs qualitative). This section covers the quantitative tools; the next covers qualitative coding and annotation, plus the reporting tools both kinds of work eventually pass through.
-
-- **R**, **Python** – Programming languages commonly used for data analysis; both let you save your analysis as a **script** (saved computer instructions that can be re-run to repeat a task), so the steps are transparent and repeatable
-- **SPSS Syntax** – A saved set of commands that repeats an analysis in the SPSS statistical software package, playing the same transparency role as an R or Python script
-- **Git** – A version control system that records successive changes to code, text, or data files over time, so any earlier state can be recovered and the history of who changed what is preserved
-- **Code quality tools** – Tools and practices for checking that a calculation behaves as expected, e.g. through automated tests: [The Turing Way: Code Quality](https://the-turing-way.netlify.app/reproducible-research/code-quality.html)
-- **Environment management** – Tools that record the exact software versions and **dependencies** (additional software a project's code needs to run) a project used, so it can be re-run the same way later or on another machine. This is often done with lightweight, language-specific tools such as [renv](https://the-turing-way.netlify.app/reproducible-research/renv/renv-options.html) for R, which records and helps restore the exact versions of R **packages** (reusable, shareable bundles of software code) a project used - or with full containers (e.g. Docker) that package the entire operating environment. renv is not itself a container; it produces something closer to a **lockfile** (a record of the exact dependency versions needed to recreate an environment later).
-- **Code Ocean** – Share "code capsules" (a code capsule bundles your code, data, and computing environment together so someone else can run it without recreating your setup): [https://codeocean.com](https://codeocean.com)
-
-**Cool Access LA**: **Git** tracks changes to the analysis scripts as the team revises them, so an earlier version can always be recovered. **Environment management** (renv) records the exact R package versions used, helping the team recreate the same computing environment for a later rerun.
-
-::: challenge
-
-## A version-control scenario (~4 min)
-
-The team already uses Git and committed yesterday's working script. Today, Dr. Torres's research assistant edited the analysis script and the resulting figure changed; the input data and software environment are unchanged. A collaborator asks what changed and whether yesterday's figure can be recovered. Which tool from this episode would you reach for, and what would you do with it?
-
-::: solution
-
-Git. You would compare the current version of the script against yesterday's version to see exactly what changed, and you could recover the earlier version of the script (and re-generate the earlier figure) if needed. This doesn't tell you which figure is scientifically correct - only documentation and re-analysis can establish that - but it does let you inspect and recover the change itself.
 
 :::
 
@@ -187,6 +189,8 @@ Any workflow gap, connected to a specific practice and a specific check plus its
 :::
 
 :::
+
+The final episode turns these workflow improvements into service decisions: what check is useful, what its limits are, and who has the expertise and access to carry it out.
 
 ::: keypoints
 

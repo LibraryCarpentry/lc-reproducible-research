@@ -97,10 +97,6 @@ Both answers point at the same kind of gap: a named artifact (a script, an excer
 
 :::
 
-## Looking ahead
-
-Before judging whether a result can be checked, you first need to know what would count as evidence. Carry this question into the next episode: **what would you ask a researcher for, before you could judge whether their work can be checked?** The Benefits and Challenges episode picks up exactly that question, from the researcher's side of the conversation.
-
 ::: callout
 ### Optional: the "reproducibility crisis" debate (~10 min if discussed)
 
@@ -130,6 +126,10 @@ However, not everyone agrees the "crisis" framing is the right one. Two examples
 Do you agree that “crisis” is the right framing, based on the two perspectives above? What evidence would help you judge how big the problem actually is? Looking at the list of reasons for irreproducibility above, which one do you think a library service is best positioned to address?
 
 :::
+
+## Looking ahead
+
+Before judging whether a result can be checked, you first need to know what would count as evidence. Carry this question into the next episode: **what would you ask a researcher for, before you could judge whether their work can be checked?** The Benefits and Challenges episode picks up exactly that question, from the researcher's side of the conversation.
 
 ::: keypoints
 

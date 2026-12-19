@@ -18,7 +18,7 @@ exercises: 12
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-This episode asks a single question: how would you know whether a result can be checked, and what counts as evidence that it has been? The next episode applies that question to openness and a running case; here, we build the vocabulary.
+The Introduction distinguished making materials available from successfully checking a result. This episode asks: how would you know whether a result can be checked, and what counts as evidence that it has been? The next episode applies that question to openness and a running case; here, we build the vocabulary.
 
 ## Reproducibility: Some Definitions
 
