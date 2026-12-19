@@ -64,7 +64,7 @@ Good documentation makes data collection methods clear and reusable, so someone 
 - **Codebooks** – A document that records, for each variable in a dataset, its name, meaning, permitted values, units, and how missing data is coded
 - **Electronic Lab Notebooks (ELNs)** – A digital replacement for a paper lab notebook, used to record experimental procedures, observations, and results in a searchable, shareable form (e.g. Jupyter as a notebook interface, or a dedicated ELN platform like LabArchives)
 
-**Cool Access LA**: recall the project packet from [Making Research Checkable](making-research-checkable.md). A **README and codebook** could explain the survey columns and document which materials are restricted and why; the packet so far includes only one codebook entry, not complete documentation. The codebook entry from that packet: `q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer`. (This is invented teaching data, not a real survey.)
+**Cool Access LA**: recall the project packet from [Making Research Checkable](making-research-checkable.md). A **README and codebook** could explain the survey columns and document which materials are restricted and why; the packet so far includes only one codebook entry, not complete documentation. The codebook entry from that packet: `q1a = days in the past 7 days when the respondent could not reach a cooling space; valid day counts 0-7; special missing-response code 99 = no answer`. (This is invented teaching data, not a real survey.)
 
 ::: challenge
 
@@ -74,7 +74,7 @@ Looking at the codebook entry above (`99 = no answer`), what would happen if som
 
 ::: solution
 
-Treating "no answer" as "99 days" would inflate totals and averages that include those values and could distort comparisons. There are only 7 days in the period measured, so 99 is not a possible count. An analyst might notice that problem without a codebook, but the codebook explains what 99 actually means and how it should be handled.
+Treating "no answer" as "99 days" would inflate totals and averages that include those values and could distort comparisons. There are only 7 days in the period measured, so 99 is not a possible count. An analyst might notice that problem without a codebook, but the codebook identifies 99 as "no answer" and not a count of days. The analysis documentation should also record how missing responses were handled.
 
 :::
 
