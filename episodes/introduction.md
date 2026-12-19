@@ -67,7 +67,7 @@ The public dataset illustrates openness, since it's accessible to anyone, but no
 
 Before we go further: in your own words, why might a funder or journal care whether a study is reproducible?
 
-**Possible answers**: reproducibility lets funders and journals verify that public or grant money produced results that hold up under scrutiny; it can help errors be found and investigated; and it lets other researchers build on the work with confidence instead of re-doing it from scratch. A good answer ties reproducibility to a chance to inspect an analysis, find an error, or trace a result. A successful rerun does not guarantee sound conclusions, so it is not a good answer to say it does.
+**Possible answers**: reproducibility lets funders and journals verify that public or grant money produced results that hold up under scrutiny; it can help errors be found and investigated; and it lets other researchers build on the work with confidence instead of re-doing it from scratch. A good answer ties reproducibility to a chance to inspect an analysis, find an error, or trace a result. A successful rerun does not guarantee sound conclusions, so do not accept that as an answer.
 
 :::
 
