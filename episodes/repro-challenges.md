@@ -46,6 +46,8 @@ Reproducibility also helps individual researchers:
 
 As a group, name four benefits of reproducibility total - at least one for science and one for individual researchers. Then pick one and explain specifically how it helps someone detect an error or scrutinize a claim (that's the research-integrity connection, not just convenience).
 
+**Possible answers**: benefits include easier error detection, clearer reuse, more efficient handoffs, and greater confidence in documented work. A good integrity explanation names a mechanism, for example: recording the analysis steps lets another person rerun them and notice a discrepancy. Convenience alone does not explain the integrity connection.
+
 :::
 
 ## Common Challenges
@@ -75,6 +77,8 @@ These challenges can be addressed with the right support:
 (~5 min)
 
 First, as a group, list four challenges researchers face in making work reproducible (use the list above or your own experience). Then pick one - the documentation handoff to a new team member, Dr. Torres's interview-recording restriction, or one of your own - and with a partner, name one feasible next action that addresses it and who would take it.
+
+**Possible answers**: the four challenges are time, skills, sharing restrictions, and technical barriers. For the documentation handoff, Dr. Torres and the new assistant could review the README together and record the steps that are unclear. For the restricted recordings, the team could document an approved access route without releasing the recordings. Accept any other action that addresses the named challenge and names someone with the access or expertise to carry it out.
 
 :::
 
