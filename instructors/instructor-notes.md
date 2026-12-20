@@ -21,13 +21,12 @@ These are still planning estimates, not measured pilot times - treat this table 
 
 Several terms in this lesson assume background knowledge that a general library audience may not have. Most are now defined inline on first use (see the glossary in `learners/reference.md` for the full list), but be ready for follow-up questions on:
 
-- **Student t-test** - no longer used in the coin-toss example (see below), but mentioned here for instructors who want to extend the example for a more statistically sophisticated audience; the episode itself never mentions it to learners
 - **Active citation** and **code capsule** (Tools for Reproducible Research Workflows) - neither is a familiar term outside specific research communities
 - **Robust**, in the reproducibility matrix (Understanding Reproducibility) - distinct from reproduced/replicated/generalized, and easy to skip past without noticing it's a fourth category
 
 ## The coin-toss example no longer uses a significance test
 
-The original version asked learners to accept that "no significant difference from chance" meant the coin was fair, then treated two such non-significant results as "reproducing" the finding. That's a real statistical misconception (failing to detect a difference isn't the same as proving there isn't one), and teaching it alongside the reproducibility concept risked confusing both ideas at once. The current example uses a plain proportion (53 tails out of 100 tosses) instead, so reproducing the study just means recalculating the same proportion from the same data. If a learner asks about extending the example for a more statistically sophisticated audience, you can introduce a **Student t-test** as a common way to compare an observed average against an expected value, but be careful to teach that a non-significant result means "we did not detect a difference," not "we proved there is none."
+The original version asked learners to accept that "no significant difference from chance" meant the coin was fair, then treated two such non-significant results as "reproducing" the finding. That's a real statistical misconception (failing to detect a difference isn't the same as proving there isn't one), and teaching it alongside the reproducibility concept risked confusing both ideas at once. The current example uses a plain proportion (53 tails out of 100 tosses) instead, so reproducing the study just means recalculating the same proportion from the same data. If a learner asks why the example avoids a statistical test, the short answer is that the lesson is about whether a result can be recalculated, not about whether the result is statistically sound.
 
 ## The "Role of the Libraries" episode
 
