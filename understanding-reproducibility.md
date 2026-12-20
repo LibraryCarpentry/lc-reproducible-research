@@ -18,7 +18,7 @@ exercises: 12
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-This episode asks a single question: how would you know whether a result can be checked, and what counts as evidence that it has been? The next episode applies that question to openness and a running case; here, we build the vocabulary.
+The Introduction distinguished making materials available from successfully checking a result. This episode asks: how would you know whether a result can be checked, and what counts as evidence that it has been? The next episode applies that question to openness and a running case; here, we build the vocabulary.
 
 ## Reproducibility: Some Definitions
 
@@ -105,6 +105,8 @@ For each scenario below, decide whether it describes reproducing, replicating, o
 
 Can you provide additional examples of reproducible studies from various disciplines or research types?
 
+**Possible answers**: ask what data and analysis steps stayed the same in each example. If an example uses newly collected data, ask whether it answers the same research question with the same analysis steps. If it does, it is a replication attempt, and whether it corroborates the original finding depends on the results. New data alone does not make a replication. Learners do not need to know a published study; they can adapt the coin-toss example.
+
 :::
 
 ## Reproducibility Across Methodologies and Research Disciplines
@@ -125,11 +127,15 @@ For this lesson, qualitative transparency means documenting how material was sel
 
 What would you inspect to check a quantitative result, like a survey calculation? What would you inspect to trace a qualitative interpretation, like an analysis of interview transcripts? Discuss in pairs how these two kinds of checking differ.
 
+**Possible answers**: for the survey calculation, name the input data, the recorded analysis steps or code, and the computing conditions an authorized analyst would need. That analyst would then compare a rerun result with the reported result. Learners describe this check here; they do not perform it. For the interview interpretation, inspect how material was selected, coded, and interpreted, including the source passages and the reasoning behind the claim. Neither check on its own shows that every conclusion is sound, and a traceable qualitative interpretation need not be the only reasonable one.
+
 :::
 
 ::: keypoints
 
 - Reproducibility usually means obtaining the same results with the same data and the same analysis steps.
+- Replication uses new data to address the same question with the same analysis steps. Generalization concerns whether findings apply in other contexts or populations.
+- A computational check reruns analysis steps. Qualitative process transparency lets someone trace and assess the evidence and reasoning without requiring an identical interpretation.
 - Across different disciplines and methodologies, the understanding of what reproducibility means can be very different.
 
 :::
