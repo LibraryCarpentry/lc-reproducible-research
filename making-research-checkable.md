@@ -55,7 +55,7 @@ Which of these is reproduction? Which is replication? Does restricting the inter
 
 1. Reproduction - same data, same method.
 2. Replication using new data. Because the setting also changes (a different city), this can additionally provide evidence about generalizability - one matching result in a new place does not prove the finding holds everywhere, but it is a data point toward that.
-3. This is not reproduction or replication, it is about **openness**. The survey analysis can be reproduced if the documented workflow runs successfully for someone else - that is a reproducibility question. Whether the interview recordings are public is a separate, openness question. An authorized reviewer could still trace the interview analysis using Dr. Torres's coding records and decision notes, even without the recordings becoming public. Restricting some material does not automatically make the rest of the project unreproducible.
+3. This is not reproduction or replication, it is about **openness**. The survey analysis can be reproduced if the documented workflow runs successfully for someone else - that is a reproducibility question. Whether the interview recordings are public is a separate, openness question. An authorized reviewer could trace the interview analysis if adequate source material, coding records, and decision notes are available through an approved access route; the recordings need not become public. Restricting some material does not automatically make the rest of the project unreproducible.
 
 :::
 
@@ -65,7 +65,7 @@ Which of these is reproduction? Which is replication? Does restricting the inter
 
 The rest of this lesson refers back to a small, fictional packet from Dr. Torres's project (invented teaching material, not a real dataset):
 
-- `survey.csv` - household survey responses. One codebook entry: `q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer`
+- `survey.csv` - household survey responses. One codebook entry: `q1a = days in the past 7 days when the respondent could not reach a cooling space; valid day counts 0-7; special missing-response code 99 = no answer`
 - `analysis.R` - a script that is said to produce **Figure 2: Days without cooling access, by neighborhood** in the team's draft report, using `survey.csv`
 - One interview claim in the draft report: "Several residents described walking to the library specifically to use air conditioning." One supporting excerpt is on file:
 
@@ -88,7 +88,7 @@ Do not invent an answer (a specific software version, a specific file version, a
 
 ::: solution
 
-1. Which exact version of `survey.csv` `analysis.R` was run against (the file may have been edited since the figure was made), and what software/package versions `analysis.R` needs to run. Having the script and the data file named isn't sufficient by itself - the connection between "this script, run on this version of this file, with this software" is what actually has to be documented before someone can reproduce the figure.
+1. Which versions of both `survey.csv` and `analysis.R` produced Figure 2 (either file may have been edited since the figure was made), how to run the recorded steps, and which software and package versions they need. You would also ask for the reported Figure 2, because a rerun needs something to compare against. Having the script and the data file named isn't sufficient by itself - the connection between "this script, run on this version of this file, with this software" is what actually has to be documented before someone can reproduce the figure. The rerun would still have to be attempted before anyone knows its result.
 2. At minimum, excerpts and analytic notes for the other residents the claim describes - one coded excerpt supports a claim about one participant, not "several." Two acceptable directions: ask for more excerpts showing the same pattern (to check whether "several" holds up), or ask that the claim be narrowed to match the one piece of evidence shown ("one resident described..."). A coding scheme - the rules for what counts as an "access barrier" - is necessary but not sufficient here: it tells you the criteria, but checking whether a *plural* claim holds also requires seeing the individual excerpts and applied codes across enough of the interviews, not just confirming the scheme itself is well-defined. (Whether multiple examples are required at all depends on the qualitative approach in use - some traditions treat one richly-analyzed case as sufficient evidence for a claim about that case, without claiming it generalizes. The gap here is specifically that the evidence shown doesn't match the claim's plural scope, not a universal rule that every qualitative claim needs several examples.)
 
 Both answers point at the same kind of gap: a named artifact (a script, an excerpt) is not yet a documented *connection* between that artifact and the claim it supports. That gap - not the artifact's mere existence - is usually what a librarian can help close.
@@ -96,10 +96,6 @@ Both answers point at the same kind of gap: a named artifact (a script, an excer
 :::
 
 :::
-
-## Looking ahead
-
-Before judging whether a result can be checked, you first need to know what would count as evidence. Carry this question into the next episode: **what would you ask a researcher for, before you could judge whether their work can be checked?** The Benefits and Challenges episode picks up exactly that question, from the researcher's side of the conversation.
 
 ::: callout
 ### Optional: the "reproducibility crisis" debate (~10 min if discussed)
@@ -130,6 +126,10 @@ However, not everyone agrees the "crisis" framing is the right one. Two examples
 Do you agree that “crisis” is the right framing, based on the two perspectives above? What evidence would help you judge how big the problem actually is? Looking at the list of reasons for irreproducibility above, which one do you think a library service is best positioned to address?
 
 :::
+
+## Looking ahead
+
+Before judging whether a result can be checked, you first need to know what would count as evidence. Carry this question into the next episode: **what would you ask a researcher for, before you could judge whether their work can be checked?** The Benefits and Challenges episode picks up exactly that question, from the researcher's side of the conversation.
 
 ::: keypoints
 

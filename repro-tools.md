@@ -22,6 +22,8 @@ exercises: 23
 
 ## What is a Reproducible Research Workflow?
 
+The previous episode identified time, skills, sharing restrictions, and technical barriers. Here, we will match specific workflow gaps to practices and tools, then explain what each improvement would let someone check.
+
 A research workflow is the sequence of steps a researcher takes to produce outputs like a dataset, an analysis, or a publication.
 
 Reproducibility can be improved in three key areas:
@@ -42,12 +44,12 @@ Using the right tools helps researchers automate tasks, track changes, and make 
 
 ## Sort the stages (~3 min)
 
-Before reading further, try sorting these tasks into the three workflow stages above (data collection and processing / data analysis / writing and reporting): describing what each survey column means, calculating a result from the data, writing up the findings, and keeping a record of changes to a script.
+Before reading further, try sorting these tasks into the three workflow stages above (data collection and processing / data analysis / writing and reporting): describing what each survey column means, calculating a result from the data, writing up the findings, and keeping a record of changes to a script. A task may belong to more than one stage. Explain your choice where stages overlap.
 
 ::: solution
 
 - **Data collection and processing**: describing what each survey column means (this is what a codebook does)
-- **Data analysis**: calculating a result, keeping a record of changes to a script (version control is most often introduced once code exists to track, so it spans analysis and reporting)
+- **Data analysis**: calculating a result. Keeping a record of changes to a script can span stages, depending on whether the script collects, processes, analyzes, or reports data.
 - **Writing and reporting results**: writing up the findings
 
 :::
@@ -64,7 +66,7 @@ Good documentation makes data collection methods clear and reusable, so someone 
 - **Codebooks** – A document that records, for each variable in a dataset, its name, meaning, permitted values, units, and how missing data is coded
 - **Electronic Lab Notebooks (ELNs)** – A digital replacement for a paper lab notebook, used to record experimental procedures, observations, and results in a searchable, shareable form (e.g. Jupyter as a notebook interface, or a dedicated ELN platform like LabArchives)
 
-**Cool Access LA**: recall the project packet from [Making Research Checkable](making-research-checkable.md). A **README and codebook** explain what each survey column means and note which files (the interview recordings) are restricted and why. The codebook entry from that packet: `q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer`. (This is invented teaching data, not a real survey.)
+**Cool Access LA**: recall the project packet from [Making Research Checkable](making-research-checkable.md). A **README and codebook** could explain the survey columns and document which materials are restricted and why; the packet so far includes only one codebook entry, not complete documentation. The codebook entry from that packet: `q1a = days in the past 7 days when the respondent could not reach a cooling space; valid day counts 0-7; special missing-response code 99 = no answer`. (This is invented teaching data, not a real survey.)
 
 ::: challenge
 
@@ -74,35 +76,7 @@ Looking at the codebook entry above (`99 = no answer`), what would happen if som
 
 ::: solution
 
-It would badly distort any calculation involving that column - averages, totals, or comparisons would be skewed upward by treating "no answer" as "99 days," which isn't a real possible value (there are only 7 days in a week). This is exactly the kind of error a codebook prevents: without it, a second analyst has no way to know 99 is a special code rather than real data.
-
-:::
-
-:::
-
-::: challenge
-
-## What would you ask for - and what would you do next? (~6 min)
-
-Dr. Torres's research assistant hands off this note along with the project folder (this is invented teaching material, not a real project):
-
-> Cool Access LA survey analysis. Use `survey.csv` and `analysis.R` to make the chart in the report. Run it in R. Interview recordings are restricted; approved excerpts are included separately.
-
-With a partner:
-
-1. Identify one missing connection between this note and the packet from [Making Research Checkable](making-research-checkable.md) - the same kind of gap the "What connects to what?" question there asked about.
-2. Propose one specific improvement that would close it. If you don't know a fact (like an exact software version), write an explicit placeholder for it ("record the R and package versions used here") rather than inventing one.
-3. Explain what check that improvement would then make possible.
-
-::: solution
-
-1. Missing connection: the note doesn't say which version of `survey.csv` produced the chart, or what software/package versions `analysis.R` needs. (No codebook is mentioned either, but that's covered separately above.)
-2. Improvement: add a line to the project's README naming the exact `survey.csv` version used (e.g. a dated filename or a Git commit reference) and the R and package versions `analysis.R` requires.
-3. What it enables: with that recorded, a second analyst could rerun `analysis.R` against the named data version, in a matching environment, and compare the result to the report's figure - a reproducibility check that the hand-off note alone doesn't currently support. If the interview excerpts matter to the request, the documented access route is the thing to ask for, not the restricted recordings themselves.
-
-**Anticipated misconception** (not yet observed in teaching): learners may suggest asking for the restricted interview recordings directly. Redirect to the documented access route - the reproducibility question here is about the survey analysis; the interview restriction is a separate openness boundary to recognize, not work around.
-
-The [README template](https://data.research.cornell.edu/data-management/sharing/readme/) above is a useful reference for what a complete version of this README would look like once written down.
+Treating "no answer" as "99 days" would inflate totals and averages that include those values and could distort comparisons. There are only 7 days in the period measured, so 99 is not a possible count. An analyst might notice that problem without a codebook, but the codebook identifies 99 as "no answer" and not a count of days. The analysis documentation should also record how missing responses were handled.
 
 :::
 
@@ -135,6 +109,34 @@ Git. You would compare the current version of the script against yesterday's ver
 
 :::
 
+::: challenge
+
+## What would you ask for - and what would you do next? (~6 min)
+
+Dr. Torres's research assistant hands off this note along with the project folder (this is invented teaching material, not a real project):
+
+> Cool Access LA survey analysis. Use `survey.csv` and `analysis.R` to make the chart in the report. Run it in R. Interview recordings are restricted; approved excerpts are included separately.
+
+With a partner:
+
+1. Identify one missing connection between this note and the packet from [Making Research Checkable](making-research-checkable.md) - the same kind of gap the "What connects to what?" question there asked about.
+2. Propose one specific improvement that would close it. If you don't know a fact (like an exact software version), write an explicit placeholder for it ("record the R and package versions used here") rather than inventing one.
+3. Explain what check that improvement would then make possible.
+
+::: solution
+
+1. Missing connection: the note doesn't say which version of `survey.csv` produced the chart, or what software/package versions `analysis.R` needs. (No codebook is mentioned either, but that's covered separately above.)
+2. Improvement: add a README entry that identifies the versions of both `survey.csv` and `analysis.R` (e.g. a dated filename or a Git commit reference), the instructions and the R and package versions needed to run the analysis, and the reported figure to compare against. Record unknown details as questions for the team and do not invent them.
+3. What it enables: with that recorded, a second analyst could rerun `analysis.R` against the named data version, in a matching environment, and compare the result to the report's figure - a reproducibility check that the hand-off note alone doesn't currently support. If the interview excerpts matter to the request, the documented access route is the thing to ask for, not the restricted recordings themselves.
+
+**Anticipated misconception** (not yet observed in teaching): learners may suggest asking for the restricted interview recordings directly. Redirect to the documented access route - the reproducibility question here is about the survey analysis; the interview restriction is a separate openness boundary to recognize, not work around.
+
+The [README template](https://data.research.cornell.edu/data-management/sharing/readme/) above is a useful reference for what a complete version of this README would look like once written down.
+
+:::
+
+:::
+
 ## Can Someone Trace the Reported Findings?
 
 Whatever the method, tracing a finding means seeing how it connects to its evidence. For a computational result, that check often means rerunning a calculation. For a qualitative interpretation, it usually means tracing evidence and reasoning back to source material. Many projects need both at once - Cool Access LA's report has a quantitative figure and a qualitative claim side by side, each needing its own kind of check, and a project with computational steps in its qualitative workflow (like the coding software below) can need a rerun-style check there too.
@@ -145,9 +147,9 @@ Whatever the method, tracing a finding means seeing how it connects to its evide
 Once a finding - quantitative or qualitative - is ready to report, the writing tool matters less than what it preserves the connection to:
 
 - **R Markdown** – Combines R code with text, both built on **Markdown**, a lightweight plain-text formatting syntax that converts to HTML, PDF, and other formats
-- **Quarto** – Supports multiple languages; also markdown-based
+- **Quarto** – Supports multiple languages; also Markdown-based
 - **Jupyter Notebooks** – The same Jupyter environment listed as an ELN above, used here for its other common purpose: combining live Python code with results and narrative for a written report
-- **HackMD** – Collaborative markdown editor for co-writing
+- **HackMD** – Collaborative Markdown editor for co-writing
 - **Overleaf** – An online editor for **LaTeX** (a document-preparation system commonly used for polished, technical documents)
 
 **Cool Access LA**: the team codes interview transcripts in **QualCoder** or **Taguette**, then uses **Active Citation**-style annotation - each excerpt paired with a sentence on why it supports the claim - to link specific claims in the final report back to de-identified excerpts, without exposing the full restricted recordings. **Quarto** combines the quantitative survey results and the qualitative interview findings into one report - though assembling the writeup this way doesn't by itself reproduce the reasoning behind the qualitative findings; that traceability comes from the coding scheme and annotations above, not from the writing tool.
@@ -187,6 +189,8 @@ Any workflow gap, connected to a specific practice and a specific check plus its
 :::
 
 :::
+
+The final episode turns these workflow improvements into service decisions: what check is useful, what its limits are, and who has the expertise and access to carry it out.
 
 ::: keypoints
 
