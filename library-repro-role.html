@@ -344,7 +344,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>The Role of Libraries in Supporting Reproducibility</h1>
-        <p>Last updated on 2026-10-03 |
+        <p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/library-repro-role.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -384,7 +384,11 @@ out</li>
 </div>
 </div>
 <section><h2 class="section-heading" id="why-libraries">Why Libraries?<a class="anchor" aria-label="anchor" href="#why-libraries"></a></h2>
-<hr class="half-width"><p>Libraries are well positioned to support reproducible research: many
+<hr class="half-width"><p>The Tools episode matched workflow gaps to specific practices. This
+episode asks how a library can help put those improvements into
+practice, including who would carry out a check and what it would
+show.</p>
+<p>Libraries are well positioned to support reproducible research: many
 library services that already exist (open access support, research data
 management, documentation guidance) map directly onto what
 reproducibility requires. For example, a funder now requiring a
@@ -392,18 +396,19 @@ reproducibility requires. For example, a funder now requiring a
 project’s data will be organized, stored, and shared) with a documented,
 shareable dataset is asking for exactly the kind of support research
 data services already provide for other reasons.</p>
-<p>As funders and journals begin to expect not only open but also
-reproducible research, libraries can expand their support. Librarians
-work across disciplines and with researchers at all career stages. This
-makes them key partners in promoting transparency and improving research
-workflows.</p>
+<p>Existing library work in documentation, research data management, and
+scholarly communication can be an entry point for reproducibility
+support. For a particular request, the question is which task the
+library has agreed to support and who has the expertise, capacity, and
+authorized access to do it.</p>
 </section><section><h2 class="section-heading" id="how-libraries-support-reproducibility">How Libraries Support Reproducibility<a class="anchor" aria-label="anchor" href="#how-libraries-support-reproducibility"></a></h2>
-<hr class="half-width"><p>No single librarian is expected to do all of the following, and none
-of it is off-limits to a librarian who has the skills, authorized
-access, and service mandate for it. Depending on expertise, access, and
-capacity, library staff can teach a practice, implement it directly,
-collaborate with the research team, or bring in a specialist to assess
-it. Library staff can help by:</p>
+<hr class="half-width"><p>The list below gives examples of possible services, not a checklist
+for an individual librarian or for every library. No single librarian is
+expected to do all of it, and none of it is off-limits to a librarian
+who has the skills, authorized access, and service mandate for it.
+Depending on expertise, access, and capacity, library staff can teach a
+practice, implement it directly, collaborate with the research team, or
+bring in a specialist to assess it. Library staff can help by:</p>
 <ul><li>Raising awareness and offering training on reproducible research (a
 familiar entry point for many libraries, though designing good training
 is itself a real skill, not a trivial add-on)</li>
@@ -415,9 +420,9 @@ stages of a project</li>
 completeness, so someone - the researcher’s own team, or an
 appropriately skilled and authorized librarian - can rerun it later</li>
 <li>Advising on version control tools to track changes in code, data, or
-manuscripts, at whatever depth local skills support: pointing to a
-resource, troubleshooting hands-on, or referring to a research computing
-partner</li>
+drafts of a research report, at whatever depth local skills support:
+pointing to a resource, troubleshooting hands-on, or referring to a
+research computing partner</li>
 <li>Directly comparing versions of a committed script to identify
 exactly what changed, or helping restore a documented computing
 environment from a recorded lockfile - concrete technical tasks some
@@ -431,15 +436,16 @@ for it</li>
 <div id="which-service-applies-4-min" class="callout-inner">
 <h3 class="callout-title">Which service applies? (~4 min)</h3>
 <div class="callout-content">
-<p>Dr. Torres, from Cool Access LA in the previous two episodes, emails
-you: “My interview recordings have to stay in a secure, IRB-approved
-system for privacy reasons, but my funder is now asking for a
-<strong>reproducibility statement</strong> (a description of what
-someone would need in order to check or rerun the work, including any
-access limits). I have my analysis scripts and some scattered notes, but
-nothing written up in a way someone else could follow, and I don’t know
-where to start. What would you help me document first, and who would
-handle any decisions about access?”</p>
+<p>Go back to an earlier point in Cool Access LA, before the team has
+organized its documentation. Dr. Torres emails you: “My interview
+recordings have to stay in a secure, IRB-approved system for privacy
+reasons, but my funder is now asking for a <strong>reproducibility
+statement</strong> (a description of what someone would need in order to
+check or rerun the work, including any access limits). I have my
+analysis scripts and some scattered notes, but nothing written up in a
+way someone else could follow, and I don’t know where to start. What
+would you help me document first, and who would handle any decisions
+about access?”</p>
 <p>Which of the services listed above would you reach for first? Write
 your answer as a short three-line note: what you know, what’s missing,
 and the next action - including a specific check that would show whether
@@ -459,10 +465,11 @@ wouldn’t tell you.</p>
 the secure, IRB-approved system; the funder wants a reproducibility
 statement; Dr. Torres already has scripts and notes, but says herself
 that nothing is written up yet.</p>
-<p><strong>What’s missing</strong>: not the underlying materials - she
-has those - but a documented account of the data processing and analysis
-steps, organized clearly enough for another approved team member to
-follow. Start by looking at what her scripts and notes already cover
+<p><strong>What’s missing</strong>: a documented account of the data
+processing and analysis steps, organized clearly enough for another
+approved team member to follow. The email names recordings, scripts, and
+notes; it does not yet establish whether all the necessary materials are
+present. Start by looking at what her scripts and notes already cover
 before assuming a gap; the missing piece may be organization and
 explanation, not content from scratch. “Reproducible” does not require
 the recordings to leave the secure system or become public - that’s an
@@ -497,8 +504,9 @@ and their IRB protocol.</p>
 one above, not in addition - both fit the same four minutes):
 Dr. Torres’s collaborator can’t recreate the software setup needed to
 rerun the analysis on a new machine. What service or partner would you
-point them to, and what specific check would confirm whether it’s
-fixed?</p>
+point them to, and what specific check would confirm whether it’s fixed?
+Include who would perform the check, what it would show, and what it
+would still leave untested.</p>
 </div>
 </div>
 </div>
@@ -515,12 +523,13 @@ actual cause, and that’s a documentation gap you can help close. Where a
 librarian has the skills, the concrete check is comparing the recorded
 package versions (e.g. in a lockfile) against what’s actually installed
 on the collaborator’s machine, noting exactly which versions differ.
-That comparison shows whether the <em>environment</em> now matches
-what’s recorded - it does not by itself confirm the analysis reproduces;
-that still needs an actual rerun once the environment is fixed. If
-rebuilding the environment itself needs expertise beyond what’s locally
-available, refer the researcher to research computing or an appropriate
-IT partner.</p>
+That comparison shows whether the package versions you checked match the
+record. It does not show that the R version or other computing
+conditions match, and it does not confirm the analysis reproduces. Those
+need further checks and a rerun once the setup is fixed. If rebuilding
+the environment itself needs expertise beyond what’s locally available,
+refer the researcher to research computing or an appropriate IT
+partner.</p>
 </div>
 </div>
 </div>
@@ -544,7 +553,11 @@ library can go with version-control or environment-management tasks
 varies a lot by staffing - some libraries have people who do this
 hands-on, others rely on training up existing staff or partnering with a
 research computing group. Neither is the “correct” level; the point is
-knowing which one describes your library.</p>
+knowing which one describes your library. A complete answer names one
+specific task the learner’s library could support and gives a reason
+based on expertise, capacity, or authorized access. Naming a partner or
+a service boundary is also a good answer when direct support is not
+available.</p>
 </div>
 </div>
 </div>
@@ -552,10 +565,11 @@ knowing which one describes your library.</p>
 <hr class="half-width"><p>Recall the consultation flow from the Introduction: identify what
 needs checking, find the materials and decisions behind it, plan and
 attempt a scoped check, and agree a next action - whether the attempt
-was blocked by a gap or completed. Every exercise in this lesson - the
-packet-connection and README questions, the Git scenario, the
-qualitative-auditability question, and the two scenarios above - has
-been one pass through that same flow.</p>
+was blocked by a gap or completed. The packet-connection and README
+questions, the Git scenario, the qualitative-auditability question, and
+the service-choice scenario practice parts of this process: identifying
+a gap, proposing an improvement, or planning a check. They do not ask
+you to perform the checks themselves.</p>
 <div class="codewrapper sourceCode" id="cb1">
 <h3 class="code-label">MERMAID<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -616,6 +630,9 @@ points (awareness, documentation) to more specialized, technical
 services (version control, environment comparisons) - which level a
 given library offers depends on staffing and expertise, not a fixed rule
 about what librarians do or don’t do</li>
+<li>For each request, agree on a specific check, who can carry it out,
+and what its result would and would not establish. A scoped check does
+not make the library responsible for the research conclusions</li>
 <li>Reproducibility support builds on existing library expertise in
 research data and scholarly communication</li>
 </ul></div>
@@ -663,7 +680,7 @@ any links that you are not going to use.
         <p>Materials licensed under <a href="LICENSE.html">CC-BY 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.3)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
 		</div>
 		</footer></div> <!-- / div.container -->
 	<div id="to-top">
@@ -685,8 +702,8 @@ any links that you are not going to use.
   "url": "https://LibraryCarpentry.github.io/lc-reproducible-research/library-repro-role.html",
   "identifier": "https://LibraryCarpentry.github.io/lc-reproducible-research/library-repro-role.html",
   "dateCreated": "2023-08-16",
-  "dateModified": "2026-10-03",
-  "datePublished": "2026-12-08"
+  "dateModified": "2026-12-22",
+  "datePublished": "2026-12-22"
 }
 
   </script><script>

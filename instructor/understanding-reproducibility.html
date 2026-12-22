@@ -344,7 +344,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Understanding Reproducibility</h1>
-        <p>Last updated on 2026-10-03 |
+        <p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/understanding-reproducibility.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -384,10 +384,11 @@ qualitative analysis</li>
 </div>
 </div>
 </div>
-<p>This episode asks a single question: how would you know whether a
-result can be checked, and what counts as evidence that it has been? The
-next episode applies that question to openness and a running case; here,
-we build the vocabulary.</p>
+<p>The Introduction distinguished making materials available from
+successfully checking a result. This episode asks: how would you know
+whether a result can be checked, and what counts as evidence that it has
+been? The next episode applies that question to openness and a running
+case; here, we build the vocabulary.</p>
 <section><h2 class="section-heading" id="reproducibility-some-definitions">Reproducibility: Some Definitions<a class="anchor" aria-label="anchor" href="#reproducibility-some-definitions"></a></h2>
 <hr class="half-width"><p><strong>Reproducibility</strong>: Obtaining the same results using
 the same data and the same analysis steps.</p>
@@ -437,7 +438,7 @@ same?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <ol start="2" style="list-style-type: decimal"><li>Researchers re-analyze data from the original study and observe the
 same results. What stayed the same: the original data and the original
@@ -504,7 +505,7 @@ holds in a real-world field setting with a different population.</li>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <ol style="list-style-type: decimal"><li>Reproduced - same data, same method; nothing changed except who ran
 it.</li>
@@ -526,6 +527,13 @@ lab conditions.</li>
 <p>(optional, ~5 min)</p>
 <p>Can you provide additional examples of reproducible studies from
 various disciplines or research types?</p>
+<p><strong>Possible answers</strong>: ask what data and analysis steps
+stayed the same in each example. If an example uses newly collected
+data, ask whether it answers the same research question with the same
+analysis steps. If it does, it is a replication attempt, and whether it
+corroborates the original finding depends on the results. New data alone
+does not make a replication. Learners do not need to know a published
+study; they can adapt the coin-toss example.</p>
 </div>
 </div>
 </div>
@@ -564,6 +572,15 @@ scrutinized.</p>
 calculation? What would you inspect to trace a qualitative
 interpretation, like an analysis of interview transcripts? Discuss in
 pairs how these two kinds of checking differ.</p>
+<p><strong>Possible answers</strong>: for the survey calculation, name
+the input data, the recorded analysis steps or code, and the computing
+conditions an authorized analyst would need. That analyst would then
+compare a rerun result with the reported result. Learners describe this
+check here; they do not perform it. For the interview interpretation,
+inspect how material was selected, coded, and interpreted, including the
+source passages and the reasoning behind the claim. Neither check on its
+own shows that every conclusion is sound, and a traceable qualitative
+interpretation need not be the only reasonable one.</p>
 </div>
 </div>
 </div>
@@ -576,6 +593,12 @@ pairs how these two kinds of checking differ.</p>
 <div class="callout-content">
 <ul><li>Reproducibility usually means obtaining the same results with the
 same data and the same analysis steps.</li>
+<li>Replication uses new data to address the same question with the same
+analysis steps. Generalization concerns whether findings apply in other
+contexts or populations.</li>
+<li>A computational check reruns analysis steps. Qualitative process
+transparency lets someone trace and assess the evidence and reasoning
+without requiring an identical interpretation.</li>
 <li>Across different disciplines and methodologies, the understanding of
 what reproducibility means can be very different.</li>
 </ul></div>
@@ -624,7 +647,7 @@ any links that you are not going to use.
         <p>Materials licensed under <a href="LICENSE.html">CC-BY 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.3)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
 		</div>
 		</footer></div> <!-- / div.container -->
 	<div id="to-top">
@@ -646,8 +669,8 @@ any links that you are not going to use.
   "url": "https://LibraryCarpentry.github.io/lc-reproducible-research/instructor/understanding-reproducibility.html",
   "identifier": "https://LibraryCarpentry.github.io/lc-reproducible-research/instructor/understanding-reproducibility.html",
   "dateCreated": "2023-08-16",
-  "dateModified": "2026-10-03",
-  "datePublished": "2026-12-08"
+  "dateModified": "2026-12-22",
+  "datePublished": "2026-12-22"
 }
 
   </script><script>

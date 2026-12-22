@@ -346,7 +346,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Tools for Reproducible Research Workflows</h1>
-        <p>Last updated on 2026-10-03 |
+        <p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/repro-tools.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -390,7 +390,11 @@ specific task it would be used for in a research project</li>
 </div>
 </div>
 <section><h2 class="section-heading" id="what-is-a-reproducible-research-workflow">What is a Reproducible Research Workflow?<a class="anchor" aria-label="anchor" href="#what-is-a-reproducible-research-workflow"></a></h2>
-<hr class="half-width"><p>A research workflow is the sequence of steps a researcher takes to
+<hr class="half-width"><p>The previous episode identified time, skills, sharing restrictions,
+and technical barriers. Here, we will match specific workflow gaps to
+practices and tools, then explain what each improvement would let
+someone check.</p>
+<p>A research workflow is the sequence of steps a researcher takes to
 produce outputs like a dataset, an analysis, or a publication.</p>
 <p>Reproducibility can be improved in three key areas:</p>
 <ol style="list-style-type: decimal"><li><strong>Data collection and processing</strong></li>
@@ -428,7 +432,8 @@ project.</p>
 workflow stages above (data collection and processing / data analysis /
 writing and reporting): describing what each survey column means,
 calculating a result from the data, writing up the findings, and keeping
-a record of changes to a script.</p>
+a record of changes to a script. A task may belong to more than one
+stage. Explain your choice where stages overlap.</p>
 </div>
 </div>
 </div>
@@ -443,9 +448,9 @@ a record of changes to a script.</p>
 <strong>Data collection and processing</strong>: describing what
 each survey column means (this is what a codebook does)</li>
 <li>
-<strong>Data analysis</strong>: calculating a result, keeping a
-record of changes to a script (version control is most often introduced
-once code exists to track, so it spans analysis and reporting)</li>
+<strong>Data analysis</strong>: calculating a result. Keeping a
+record of changes to a script can span stages, depending on whether the
+script collects, processes, analyzes, or reports data.</li>
 <li>
 <strong>Writing and reporting results</strong>: writing up the
 findings</li>
@@ -481,10 +486,11 @@ procedures, observations, and results in a searchable, shareable form
 (e.g. Jupyter as a notebook interface, or a dedicated ELN platform like
 LabArchives)</li>
 </ul><p><strong>Cool Access LA</strong>: recall the project packet from <a href="making-research-checkable.html">Making Research Checkable</a>. A
-<strong>README and codebook</strong> explain what each survey column
-means and note which files (the interview recordings) are restricted and
-why. The codebook entry from that packet:
-<code>q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer</code>.
+<strong>README and codebook</strong> could explain the survey columns
+and document which materials are restricted and why; the packet so far
+includes only one codebook entry, not complete documentation. The
+codebook entry from that packet:
+<code>q1a = days in the past 7 days when the respondent could not reach a cooling space; valid day counts 0-7; special missing-response code 99 = no answer</code>.
 (This is invented teaching data, not a real survey.)</p>
 <div id="what-would-go-wrong-here-2-min" class="callout challenge">
 <div class="callout-square">
@@ -507,78 +513,12 @@ as if it were a real count of days, rather than a missing-data code?</p>
 </button>
 <div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
-<p>It would badly distort any calculation involving that column -
-averages, totals, or comparisons would be skewed upward by treating “no
-answer” as “99 days,” which isn’t a real possible value (there are only
-7 days in a week). This is exactly the kind of error a codebook
-prevents: without it, a second analyst has no way to know 99 is a
-special code rather than real data.</p>
-</div>
-</div>
-</div>
-</div>
-<div id="what-would-you-ask-for---and-what-would-you-do-next-6-min" class="callout challenge">
-<div class="callout-square">
-<i class="callout-icon" data-feather="zap"></i>
-</div>
-<span class="callout-header">Challenge</span>
-<div id="what-would-you-ask-for---and-what-would-you-do-next-6-min" class="callout-inner">
-<h3 class="callout-title">What would you ask for - and what would you do
-next? (~6 min)</h3>
-<div class="callout-content">
-<p>Dr. Torres’s research assistant hands off this note along with the
-project folder (this is invented teaching material, not a real
-project):</p>
-<blockquote>
-<p>Cool Access LA survey analysis. Use <code>survey.csv</code> and
-<code>analysis.R</code> to make the chart in the report. Run it in R.
-Interview recordings are restricted; approved excerpts are included
-separately.</p>
-</blockquote>
-<p>With a partner:</p>
-<ol style="list-style-type: decimal"><li>Identify one missing connection between this note and the packet
-from <a href="making-research-checkable.html">Making Research
-Checkable</a> - the same kind of gap the “What connects to what?”
-question there asked about.</li>
-<li>Propose one specific improvement that would close it. If you don’t
-know a fact (like an exact software version), write an explicit
-placeholder for it (“record the R and package versions used here”)
-rather than inventing one.</li>
-<li>Explain what check that improvement would then make possible.</li>
-</ol></div>
-</div>
-</div>
-<div id="accordionSolution3" class="accordion challenge-accordion accordion-flush">
-<div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
-  <h4 class="accordion-header" id="headingSolution3"> Show me the solution </h4>
-</button>
-<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
-<div class="accordion-body">
-<ol style="list-style-type: decimal"><li>Missing connection: the note doesn’t say which version of
-<code>survey.csv</code> produced the chart, or what software/package
-versions <code>analysis.R</code> needs. (No codebook is mentioned
-either, but that’s covered separately above.)</li>
-<li>Improvement: add a line to the project’s README naming the exact
-<code>survey.csv</code> version used (e.g. a dated filename or a Git
-commit reference) and the R and package versions <code>analysis.R</code>
-requires.</li>
-<li>What it enables: with that recorded, a second analyst could rerun
-<code>analysis.R</code> against the named data version, in a matching
-environment, and compare the result to the report’s figure - a
-reproducibility check that the hand-off note alone doesn’t currently
-support. If the interview excerpts matter to the request, the documented
-access route is the thing to ask for, not the restricted recordings
-themselves.</li>
-</ol><p><strong>Anticipated misconception</strong> (not yet observed in
-teaching): learners may suggest asking for the restricted interview
-recordings directly. Redirect to the documented access route - the
-reproducibility question here is about the survey analysis; the
-interview restriction is a separate openness boundary to recognize, not
-work around.</p>
-<p>The <a href="https://data.research.cornell.edu/data-management/sharing/readme/" class="external-link">README
-template</a> above is a useful reference for what a complete version of
-this README would look like once written down.</p>
+<p>Treating “no answer” as “99 days” would inflate totals and averages
+that include those values and could distort comparisons. There are only
+7 days in the period measured, so 99 is not a possible count. An analyst
+might notice that problem without a codebook, but the codebook
+identifies 99 as “no answer” and not a count of days. The analysis
+documentation should also record how missing responses were handled.</p>
 </div>
 </div>
 </div>
@@ -648,12 +588,12 @@ for, and what would you do with it?</p>
 </div>
 </div>
 </div>
-<div id="accordionSolution4" class="accordion challenge-accordion accordion-flush">
+<div id="accordionSolution3" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution4" aria-expanded="false" aria-controls="collapseSolution4">
-  <h4 class="accordion-header" id="headingSolution4"> Show me the solution </h4>
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
+  <h4 class="accordion-header" id="headingSolution3"> Show me the solution </h4>
 </button>
-<div id="collapseSolution4" class="accordion-collapse collapse" data-bs-parent="#accordionSolution4" aria-labelledby="headingSolution4">
+<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
 <div class="accordion-body">
 <p>Git. You would compare the current version of the script against
 yesterday’s version to see exactly what changed, and you could recover
@@ -661,6 +601,74 @@ the earlier version of the script (and re-generate the earlier figure)
 if needed. This doesn’t tell you which figure is scientifically correct
 - only documentation and re-analysis can establish that - but it does
 let you inspect and recover the change itself.</p>
+</div>
+</div>
+</div>
+</div>
+<div id="what-would-you-ask-for---and-what-would-you-do-next-6-min" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="what-would-you-ask-for---and-what-would-you-do-next-6-min" class="callout-inner">
+<h3 class="callout-title">What would you ask for - and what would you do
+next? (~6 min)</h3>
+<div class="callout-content">
+<p>Dr. Torres’s research assistant hands off this note along with the
+project folder (this is invented teaching material, not a real
+project):</p>
+<blockquote>
+<p>Cool Access LA survey analysis. Use <code>survey.csv</code> and
+<code>analysis.R</code> to make the chart in the report. Run it in R.
+Interview recordings are restricted; approved excerpts are included
+separately.</p>
+</blockquote>
+<p>With a partner:</p>
+<ol style="list-style-type: decimal"><li>Identify one missing connection between this note and the packet
+from <a href="making-research-checkable.html">Making Research
+Checkable</a> - the same kind of gap the “What connects to what?”
+question there asked about.</li>
+<li>Propose one specific improvement that would close it. If you don’t
+know a fact (like an exact software version), write an explicit
+placeholder for it (“record the R and package versions used here”)
+rather than inventing one.</li>
+<li>Explain what check that improvement would then make possible.</li>
+</ol></div>
+</div>
+</div>
+<div id="accordionSolution4" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution4" aria-expanded="false" aria-controls="collapseSolution4">
+  <h4 class="accordion-header" id="headingSolution4"> Show me the solution </h4>
+</button>
+<div id="collapseSolution4" class="accordion-collapse collapse" data-bs-parent="#accordionSolution4" aria-labelledby="headingSolution4">
+<div class="accordion-body">
+<ol style="list-style-type: decimal"><li>Missing connection: the note doesn’t say which version of
+<code>survey.csv</code> produced the chart, or what software/package
+versions <code>analysis.R</code> needs. (No codebook is mentioned
+either, but that’s covered separately above.)</li>
+<li>Improvement: add a README entry that identifies the versions of both
+<code>survey.csv</code> and <code>analysis.R</code> (e.g. a dated
+filename or a Git commit reference), the instructions and the R and
+package versions needed to run the analysis, and the reported figure to
+compare against. Record unknown details as questions for the team and do
+not invent them.</li>
+<li>What it enables: with that recorded, a second analyst could rerun
+<code>analysis.R</code> against the named data version, in a matching
+environment, and compare the result to the report’s figure - a
+reproducibility check that the hand-off note alone doesn’t currently
+support. If the interview excerpts matter to the request, the documented
+access route is the thing to ask for, not the restricted recordings
+themselves.</li>
+</ol><p><strong>Anticipated misconception</strong> (not yet observed in
+teaching): learners may suggest asking for the restricted interview
+recordings directly. Redirect to the documented access route - the
+reproducibility question here is about the survey analysis; the
+interview restriction is a separate openness boundary to recognize, not
+work around.</p>
+<p>The <a href="https://data.research.cornell.edu/data-management/sharing/readme/" class="external-link">README
+template</a> above is a useful reference for what a complete version of
+this README would look like once written down.</p>
 </div>
 </div>
 </div>
@@ -715,14 +723,14 @@ on <strong>Markdown</strong>, a lightweight plain-text formatting syntax
 that converts to HTML, PDF, and other formats</li>
 <li>
 <strong>Quarto</strong> – Supports multiple languages; also
-markdown-based</li>
+Markdown-based</li>
 <li>
 <strong>Jupyter Notebooks</strong> – The same Jupyter environment
 listed as an ELN above, used here for its other common purpose:
 combining live Python code with results and narrative for a written
 report</li>
 <li>
-<strong>HackMD</strong> – Collaborative markdown editor for
+<strong>HackMD</strong> – Collaborative Markdown editor for
 co-writing</li>
 <li>
 <strong>Overleaf</strong> – An online editor for
@@ -815,6 +823,9 @@ shorthand for the practice, not the point of the exercise.</p>
 </div>
 </div>
 </div>
+<p>The final episode turns these workflow improvements into service
+decisions: what check is useful, what its limits are, and who has the
+expertise and access to carry it out.</p>
 <div id="keypoints1" class="callout keypoints">
 <div class="callout-square">
 <i class="callout-icon" data-feather="key"></i>
@@ -879,7 +890,7 @@ any links that you are not going to use.
         <p>Materials licensed under <a href="LICENSE.html">CC-BY 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.3)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
 		</div>
 		</footer></div> <!-- / div.container -->
 	<div id="to-top">
@@ -901,8 +912,8 @@ any links that you are not going to use.
   "url": "https://LibraryCarpentry.github.io/lc-reproducible-research/instructor/repro-tools.html",
   "identifier": "https://LibraryCarpentry.github.io/lc-reproducible-research/instructor/repro-tools.html",
   "dateCreated": "2023-08-16",
-  "dateModified": "2026-10-03",
-  "datePublished": "2026-12-08"
+  "dateModified": "2026-12-22",
+  "datePublished": "2026-12-22"
 }
 
   </script><script>

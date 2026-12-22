@@ -345,7 +345,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Making Research Checkable</h1>
-        <p>Last updated on 2026-10-03 |
+        <p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/making-research-checkable.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -476,7 +476,7 @@ reproducible?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
 <ol style="list-style-type: decimal"><li>Reproduction - same data, same method.</li>
 <li>Replication using new data. Because the setting also changes (a
@@ -487,11 +487,11 @@ finding holds everywhere, but it is a data point toward that.</li>
 <strong>openness</strong>. The survey analysis can be reproduced if the
 documented workflow runs successfully for someone else - that is a
 reproducibility question. Whether the interview recordings are public is
-a separate, openness question. An authorized reviewer could still trace
-the interview analysis using Dr. Torres’s coding records and decision
-notes, even without the recordings becoming public. Restricting some
-material does not automatically make the rest of the project
-unreproducible.</li>
+a separate, openness question. An authorized reviewer could trace the
+interview analysis if adequate source material, coding records, and
+decision notes are available through an approved access route; the
+recordings need not become public. Restricting some material does not
+automatically make the rest of the project unreproducible.</li>
 </ol></div>
 </div>
 </div>
@@ -502,7 +502,7 @@ Dr. Torres’s project (invented teaching material, not a real
 dataset):</p>
 <ul><li><p><code>survey.csv</code> - household survey responses. One
 codebook entry:
-<code>q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer</code></p></li>
+<code>q1a = days in the past 7 days when the respondent could not reach a cooling space; valid day counts 0-7; special missing-response code 99 = no answer</code></p></li>
 <li><p><code>analysis.R</code> - a script that is said to produce
 <strong>Figure 2: Days without cooling access, by neighborhood</strong>
 in the team’s draft report, using <code>survey.csv</code></p></li>
@@ -551,16 +551,18 @@ ask for instead.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
-<ol style="list-style-type: decimal"><li>Which exact version of <code>survey.csv</code>
-<code>analysis.R</code> was run against (the file may have been edited
-since the figure was made), and what software/package versions
-<code>analysis.R</code> needs to run. Having the script and the data
-file named isn’t sufficient by itself - the connection between “this
-script, run on this version of this file, with this software” is what
-actually has to be documented before someone can reproduce the
-figure.</li>
+<ol style="list-style-type: decimal"><li>Which versions of both <code>survey.csv</code> and
+<code>analysis.R</code> produced Figure 2 (either file may have been
+edited since the figure was made), how to run the recorded steps, and
+which software and package versions they need. You would also ask for
+the reported Figure 2, because a rerun needs something to compare
+against. Having the script and the data file named isn’t sufficient by
+itself - the connection between “this script, run on this version of
+this file, with this software” is what actually has to be documented
+before someone can reproduce the figure. The rerun would still have to
+be attempted before anyone knows its result.</li>
 <li>At minimum, excerpts and analytic notes for the other residents the
 claim describes - one coded excerpt supports a claim about one
 participant, not “several.” Two acceptable directions: ask for more
@@ -585,13 +587,6 @@ mere existence - is usually what a librarian can help close.</p>
 </div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="looking-ahead">Looking ahead<a class="anchor" aria-label="anchor" href="#looking-ahead"></a></h2>
-<hr class="half-width"><p>Before judging whether a result can be checked, you first need to
-know what would count as evidence. Carry this question into the next
-episode: <strong>what would you ask a researcher for, before you could
-judge whether their work can be checked?</strong> The Benefits and
-Challenges episode picks up exactly that question, from the researcher’s
-side of the conversation.</p>
 <div id="optional-the-reproducibility-crisis-debate-10-min-if-discussed" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -647,6 +642,13 @@ best positioned to address?</p>
 </div>
 </div>
 </div>
+</section><section><h2 class="section-heading" id="looking-ahead">Looking ahead<a class="anchor" aria-label="anchor" href="#looking-ahead"></a></h2>
+<hr class="half-width"><p>Before judging whether a result can be checked, you first need to
+know what would count as evidence. Carry this question into the next
+episode: <strong>what would you ask a researcher for, before you could
+judge whether their work can be checked?</strong> The Benefits and
+Challenges episode picks up exactly that question, from the researcher’s
+side of the conversation.</p>
 <div id="keypoints1" class="callout keypoints">
 <div class="callout-square">
 <i class="callout-icon" data-feather="key"></i>
@@ -711,7 +713,7 @@ any links that you are not going to use.
         <p>Materials licensed under <a href="LICENSE.html">CC-BY 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.3)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
 		</div>
 		</footer></div> <!-- / div.container -->
 	<div id="to-top">
@@ -733,8 +735,8 @@ any links that you are not going to use.
   "url": "https://LibraryCarpentry.github.io/lc-reproducible-research/instructor/making-research-checkable.html",
   "identifier": "https://LibraryCarpentry.github.io/lc-reproducible-research/instructor/making-research-checkable.html",
   "dateCreated": "2023-08-16",
-  "dateModified": "2026-10-03",
-  "datePublished": "2026-12-08"
+  "dateModified": "2026-12-22",
+  "datePublished": "2026-12-22"
 }
 
   </script><script>

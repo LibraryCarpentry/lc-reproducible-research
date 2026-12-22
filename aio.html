@@ -387,7 +387,7 @@
         
 <section id="aio-introduction"><p>Content from <a href="introduction.html">Introduction</a></p>
 <hr>
-<p>Last updated on 2026-10-03 |
+<p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/introduction.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -469,8 +469,9 @@ it.</p>
 <ul>
 <li>Improve the quality and reliability of results</li>
 <li>Respond to concerns about irreproducible studies in many fields,
-sometimes referred to as a “reproducibility crisis” (see episode 3 for
-more on this framing)</li>
+sometimes referred to as a “reproducibility crisis” (see the optional
+discussion in <a href="making-research-checkable.html">Making Research
+Checkable</a> for more on this framing)</li>
 <li>Support broader changes in research, including global efforts to
 make science more open</li>
 <li>Align with funder, journal, and institutional expectations for
@@ -518,16 +519,16 @@ reproducibility? Explain your answer in one sentence.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
-<p>The public dataset illustrates openness - it’s accessible to anyone -
-but not reproducibility: the package alone doesn’t provide enough
-information for another analyst to reliably repeat the reported
-analysis. Public access alone doesn’t establish reproducibility. The
-restricted dataset illustrates reproducibility - a colleague
-successfully reran the documented workflow - without being open, since
-it isn’t publicly accessible. A project can have either property, both,
-or neither.</p>
+<p>The public dataset illustrates openness, since it’s accessible to
+anyone, but nothing shown demonstrates reproducibility. With no
+instructions or documented steps, another analyst has little to go on in
+repeating the reported analysis. Public access alone doesn’t establish
+reproducibility. The restricted dataset illustrates reproducibility - a
+colleague successfully reran the documented workflow - without being
+open, since it isn’t publicly accessible. A project can have either
+property, both, or neither.</p>
 </div>
 </div>
 </div>
@@ -544,9 +545,12 @@ or neither.</p>
 journal care whether a study is reproducible?</p>
 <p><strong>Possible answers</strong>: reproducibility lets funders and
 journals verify that public or grant money produced results that hold up
-under scrutiny; it protects institutional and publication reputations
-against retractions; and it lets other researchers build on the work
-with confidence instead of re-doing it from scratch.</p>
+under scrutiny; it can help errors be found and investigated; and it
+lets other researchers build on the work with confidence instead of
+re-doing it from scratch. A good answer ties reproducibility to a chance
+to inspect an analysis, find an error, or trace a result. A successful
+rerun does not guarantee sound conclusions, so do not accept that as an
+answer.</p>
 </div>
 </div>
 </div>
@@ -635,7 +639,7 @@ any links that you are not going to use.
  -->
 </section></section><section id="aio-understanding-reproducibility"><p>Content from <a href="understanding-reproducibility.html">Understanding Reproducibility</a></p>
 <hr>
-<p>Last updated on 2026-10-03 |
+<p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/understanding-reproducibility.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -671,10 +675,11 @@ qualitative analysis</li>
 </div>
 </div>
 </div>
-<p>This episode asks a single question: how would you know whether a
-result can be checked, and what counts as evidence that it has been? The
-next episode applies that question to openness and a running case; here,
-we build the vocabulary.</p>
+<p>The Introduction distinguished making materials available from
+successfully checking a result. This episode asks: how would you know
+whether a result can be checked, and what counts as evidence that it has
+been? The next episode applies that question to openness and a running
+case; here, we build the vocabulary.</p>
 <section><h2 class="section-heading" id="reproducibility-some-definitions">Reproducibility: Some Definitions<a class="anchor" aria-label="anchor" href="#reproducibility-some-definitions"></a>
 </h2>
 <hr class="half-width">
@@ -728,7 +733,7 @@ same?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <ol start="2" style="list-style-type: decimal">
 <li>Researchers re-analyze data from the original study and observe the
@@ -801,7 +806,7 @@ holds in a real-world field setting with a different population.</li>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <ol style="list-style-type: decimal">
 <li>Reproduced - same data, same method; nothing changed except who ran
@@ -825,6 +830,13 @@ lab conditions.</li>
 <p>(optional, ~5 min)</p>
 <p>Can you provide additional examples of reproducible studies from
 various disciplines or research types?</p>
+<p><strong>Possible answers</strong>: ask what data and analysis steps
+stayed the same in each example. If an example uses newly collected
+data, ask whether it answers the same research question with the same
+analysis steps. If it does, it is a replication attempt, and whether it
+corroborates the original finding depends on the results. New data alone
+does not make a replication. Learners do not need to know a published
+study; they can adapt the coin-toss example.</p>
 </div>
 </div>
 </div>
@@ -867,6 +879,15 @@ scrutinized.</p>
 calculation? What would you inspect to trace a qualitative
 interpretation, like an analysis of interview transcripts? Discuss in
 pairs how these two kinds of checking differ.</p>
+<p><strong>Possible answers</strong>: for the survey calculation, name
+the input data, the recorded analysis steps or code, and the computing
+conditions an authorized analyst would need. That analyst would then
+compare a rerun result with the reported result. Learners describe this
+check here; they do not perform it. For the interview interpretation,
+inspect how material was selected, coded, and interpreted, including the
+source passages and the reasoning behind the claim. Neither check on its
+own shows that every conclusion is sound, and a traceable qualitative
+interpretation need not be the only reasonable one.</p>
 </div>
 </div>
 </div>
@@ -880,6 +901,12 @@ pairs how these two kinds of checking differ.</p>
 <ul>
 <li>Reproducibility usually means obtaining the same results with the
 same data and the same analysis steps.</li>
+<li>Replication uses new data to address the same question with the same
+analysis steps. Generalization concerns whether findings apply in other
+contexts or populations.</li>
+<li>A computational check reruns analysis steps. Qualitative process
+transparency lets someone trace and assess the evidence and reasoning
+without requiring an identical interpretation.</li>
 <li>Across different disciplines and methodologies, the understanding of
 what reproducibility means can be very different.</li>
 </ul>
@@ -893,7 +920,7 @@ any links that you are not going to use.
 </div>
 </section></section><section id="aio-making-research-checkable"><p>Content from <a href="making-research-checkable.html">Making Research Checkable</a></p>
 <hr>
-<p>Last updated on 2026-10-03 |
+<p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/making-research-checkable.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -1030,7 +1057,7 @@ reproducible?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
 <ol style="list-style-type: decimal">
 <li>Reproduction - same data, same method.</li>
@@ -1042,11 +1069,11 @@ finding holds everywhere, but it is a data point toward that.</li>
 <strong>openness</strong>. The survey analysis can be reproduced if the
 documented workflow runs successfully for someone else - that is a
 reproducibility question. Whether the interview recordings are public is
-a separate, openness question. An authorized reviewer could still trace
-the interview analysis using Dr. Torres’s coding records and decision
-notes, even without the recordings becoming public. Restricting some
-material does not automatically make the rest of the project
-unreproducible.</li>
+a separate, openness question. An authorized reviewer could trace the
+interview analysis if adequate source material, coding records, and
+decision notes are available through an approved access route; the
+recordings need not become public. Restricting some material does not
+automatically make the rest of the project unreproducible.</li>
 </ol>
 </div>
 </div>
@@ -1061,7 +1088,7 @@ dataset):</p>
 <ul>
 <li><p><code>survey.csv</code> - household survey responses. One
 codebook entry:
-<code>q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer</code></p></li>
+<code>q1a = days in the past 7 days when the respondent could not reach a cooling space; valid day counts 0-7; special missing-response code 99 = no answer</code></p></li>
 <li><p><code>analysis.R</code> - a script that is said to produce
 <strong>Figure 2: Days without cooling access, by neighborhood</strong>
 in the team’s draft report, using <code>survey.csv</code></p></li>
@@ -1113,17 +1140,19 @@ ask for instead.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
 <ol style="list-style-type: decimal">
-<li>Which exact version of <code>survey.csv</code>
-<code>analysis.R</code> was run against (the file may have been edited
-since the figure was made), and what software/package versions
-<code>analysis.R</code> needs to run. Having the script and the data
-file named isn’t sufficient by itself - the connection between “this
-script, run on this version of this file, with this software” is what
-actually has to be documented before someone can reproduce the
-figure.</li>
+<li>Which versions of both <code>survey.csv</code> and
+<code>analysis.R</code> produced Figure 2 (either file may have been
+edited since the figure was made), how to run the recorded steps, and
+which software and package versions they need. You would also ask for
+the reported Figure 2, because a rerun needs something to compare
+against. Having the script and the data file named isn’t sufficient by
+itself - the connection between “this script, run on this version of
+this file, with this software” is what actually has to be documented
+before someone can reproduce the figure. The rerun would still have to
+be attempted before anyone knows its result.</li>
 <li>At minimum, excerpts and analytic notes for the other residents the
 claim describes - one coded excerpt supports a claim about one
 participant, not “several.” Two acceptable directions: ask for more
@@ -1149,15 +1178,6 @@ mere existence - is usually what a librarian can help close.</p>
 </div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="looking-ahead">Looking ahead<a class="anchor" aria-label="anchor" href="#looking-ahead"></a>
-</h2>
-<hr class="half-width">
-<p>Before judging whether a result can be checked, you first need to
-know what would count as evidence. Carry this question into the next
-episode: <strong>what would you ask a researcher for, before you could
-judge whether their work can be checked?</strong> The Benefits and
-Challenges episode picks up exactly that question, from the researcher’s
-side of the conversation.</p>
 <div id="optional-the-reproducibility-crisis-debate-10-min-if-discussed" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -1217,6 +1237,15 @@ best positioned to address?</p>
 </div>
 </div>
 </div>
+</section><section><h2 class="section-heading" id="looking-ahead">Looking ahead<a class="anchor" aria-label="anchor" href="#looking-ahead"></a>
+</h2>
+<hr class="half-width">
+<p>Before judging whether a result can be checked, you first need to
+know what would count as evidence. Carry this question into the next
+episode: <strong>what would you ask a researcher for, before you could
+judge whether their work can be checked?</strong> The Benefits and
+Challenges episode picks up exactly that question, from the researcher’s
+side of the conversation.</p>
 <div id="keypoints1" class="callout keypoints">
 <div class="callout-square">
 <i class="callout-icon" data-feather="key"></i>
@@ -1247,7 +1276,7 @@ any links that you are not going to use.
  -->
 </section></section><section id="aio-repro-challenges"><p>Content from <a href="repro-challenges.html">Benefits and Challenges of Reproducibility</a></p>
 <hr>
-<p>Last updated on 2026-10-03 |
+<p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/repro-challenges.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -1328,6 +1357,12 @@ one for science and one for individual researchers. Then pick one and
 explain specifically how it helps someone detect an error or scrutinize
 a claim (that’s the research-integrity connection, not just
 convenience).</p>
+<p><strong>Possible answers</strong>: benefits include easier error
+detection, clearer reuse, more efficient handoffs, and greater
+confidence in documented work. A good integrity explanation names a
+mechanism, for example: recording the analysis steps lets another person
+rerun them and notice a discrepancy. Convenience alone does not explain
+the integrity connection.</p>
 </div>
 </div>
 </div>
@@ -1400,9 +1435,20 @@ one - the documentation handoff to a new team member, Dr. Torres’s
 interview-recording restriction, or one of your own - and with a
 partner, name one feasible next action that addresses it and who would
 take it.</p>
+<p><strong>Possible answers</strong>: the four challenges are time,
+skills, sharing restrictions, and technical barriers. For the
+documentation handoff, Dr. Torres and the new assistant could review the
+README together and record the steps that are unclear. For the
+restricted recordings, the team could document an approved access route
+without releasing the recordings. Accept any other action that addresses
+the named challenge and names someone with the access or expertise to
+carry it out.</p>
 </div>
 </div>
 </div>
+<p>Next, we will match these challenges to documentation,
+version-control, and reporting practices, using Cool Access LA to ask
+what each improvement would let someone check.</p>
 <div id="keypoints1" class="callout keypoints">
 <div class="callout-square">
 <i class="callout-icon" data-feather="key"></i>
@@ -1427,7 +1473,7 @@ any links that you are not going to use.
  -->
 </section></section><section id="aio-repro-tools"><p>Content from <a href="repro-tools.html">Tools for Reproducible Research Workflows</a></p>
 <hr>
-<p>Last updated on 2026-10-03 |
+<p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/repro-tools.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -1469,6 +1515,10 @@ specific task it would be used for in a research project</li>
 <section><h2 class="section-heading" id="what-is-a-reproducible-research-workflow">What is a Reproducible Research Workflow?<a class="anchor" aria-label="anchor" href="#what-is-a-reproducible-research-workflow"></a>
 </h2>
 <hr class="half-width">
+<p>The previous episode identified time, skills, sharing restrictions,
+and technical barriers. Here, we will match specific workflow gaps to
+practices and tools, then explain what each improvement would let
+someone check.</p>
 <p>A research workflow is the sequence of steps a researcher takes to
 produce outputs like a dataset, an analysis, or a publication.</p>
 <p>Reproducibility can be improved in three key areas:</p>
@@ -1509,7 +1559,8 @@ project.</p>
 workflow stages above (data collection and processing / data analysis /
 writing and reporting): describing what each survey column means,
 calculating a result from the data, writing up the findings, and keeping
-a record of changes to a script.</p>
+a record of changes to a script. A task may belong to more than one
+stage. Explain your choice where stages overlap.</p>
 </div>
 </div>
 </div>
@@ -1525,9 +1576,9 @@ a record of changes to a script.</p>
 <strong>Data collection and processing</strong>: describing what
 each survey column means (this is what a codebook does)</li>
 <li>
-<strong>Data analysis</strong>: calculating a result, keeping a
-record of changes to a script (version control is most often introduced
-once code exists to track, so it spans analysis and reporting)</li>
+<strong>Data analysis</strong>: calculating a result. Keeping a
+record of changes to a script can span stages, depending on whether the
+script collects, processes, analyzes, or reports data.</li>
 <li>
 <strong>Writing and reporting results</strong>: writing up the
 findings</li>
@@ -1568,10 +1619,11 @@ procedures, observations, and results in a searchable, shareable form
 LabArchives)</li>
 </ul>
 <p><strong>Cool Access LA</strong>: recall the project packet from <a href="making-research-checkable.html">Making Research Checkable</a>. A
-<strong>README and codebook</strong> explain what each survey column
-means and note which files (the interview recordings) are restricted and
-why. The codebook entry from that packet:
-<code>q1a = days in the past 7 days when the respondent could not reach a cooling space; allowed values 0-7; 99 = no answer</code>.
+<strong>README and codebook</strong> could explain the survey columns
+and document which materials are restricted and why; the packet so far
+includes only one codebook entry, not complete documentation. The
+codebook entry from that packet:
+<code>q1a = days in the past 7 days when the respondent could not reach a cooling space; valid day counts 0-7; special missing-response code 99 = no answer</code>.
 (This is invented teaching data, not a real survey.)</p>
 <div id="what-would-go-wrong-here-2-min" class="callout challenge">
 <div class="callout-square">
@@ -1594,82 +1646,12 @@ as if it were a real count of days, rather than a missing-data code?</p>
 </button>
 <div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
-<p>It would badly distort any calculation involving that column -
-averages, totals, or comparisons would be skewed upward by treating “no
-answer” as “99 days,” which isn’t a real possible value (there are only
-7 days in a week). This is exactly the kind of error a codebook
-prevents: without it, a second analyst has no way to know 99 is a
-special code rather than real data.</p>
-</div>
-</div>
-</div>
-</div>
-<div id="what-would-you-ask-for---and-what-would-you-do-next-6-min" class="callout challenge">
-<div class="callout-square">
-<i class="callout-icon" data-feather="zap"></i>
-</div>
-<span class="callout-header">Challenge</span>
-<div id="what-would-you-ask-for---and-what-would-you-do-next-6-min" class="callout-inner">
-<h3 class="callout-title">What would you ask for - and what would you do
-next? (~6 min)</h3>
-<div class="callout-content">
-<p>Dr. Torres’s research assistant hands off this note along with the
-project folder (this is invented teaching material, not a real
-project):</p>
-<blockquote>
-<p>Cool Access LA survey analysis. Use <code>survey.csv</code> and
-<code>analysis.R</code> to make the chart in the report. Run it in R.
-Interview recordings are restricted; approved excerpts are included
-separately.</p>
-</blockquote>
-<p>With a partner:</p>
-<ol style="list-style-type: decimal">
-<li>Identify one missing connection between this note and the packet
-from <a href="making-research-checkable.html">Making Research
-Checkable</a> - the same kind of gap the “What connects to what?”
-question there asked about.</li>
-<li>Propose one specific improvement that would close it. If you don’t
-know a fact (like an exact software version), write an explicit
-placeholder for it (“record the R and package versions used here”)
-rather than inventing one.</li>
-<li>Explain what check that improvement would then make possible.</li>
-</ol>
-</div>
-</div>
-</div>
-<div id="accordionSolution3" class="accordion challenge-accordion accordion-flush">
-<div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
-  <h4 class="accordion-header" id="headingSolution3"> Show me the solution </h4>
-</button>
-<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
-<div class="accordion-body">
-<ol style="list-style-type: decimal">
-<li>Missing connection: the note doesn’t say which version of
-<code>survey.csv</code> produced the chart, or what software/package
-versions <code>analysis.R</code> needs. (No codebook is mentioned
-either, but that’s covered separately above.)</li>
-<li>Improvement: add a line to the project’s README naming the exact
-<code>survey.csv</code> version used (e.g. a dated filename or a Git
-commit reference) and the R and package versions <code>analysis.R</code>
-requires.</li>
-<li>What it enables: with that recorded, a second analyst could rerun
-<code>analysis.R</code> against the named data version, in a matching
-environment, and compare the result to the report’s figure - a
-reproducibility check that the hand-off note alone doesn’t currently
-support. If the interview excerpts matter to the request, the documented
-access route is the thing to ask for, not the restricted recordings
-themselves.</li>
-</ol>
-<p><strong>Anticipated misconception</strong> (not yet observed in
-teaching): learners may suggest asking for the restricted interview
-recordings directly. Redirect to the documented access route - the
-reproducibility question here is about the survey analysis; the
-interview restriction is a separate openness boundary to recognize, not
-work around.</p>
-<p>The <a href="https://data.research.cornell.edu/data-management/sharing/readme/" class="external-link">README
-template</a> above is a useful reference for what a complete version of
-this README would look like once written down.</p>
+<p>Treating “no answer” as “99 days” would inflate totals and averages
+that include those values and could distort comparisons. There are only
+7 days in the period measured, so 99 is not a possible count. An analyst
+might notice that problem without a codebook, but the codebook
+identifies 99 as “no answer” and not a count of days. The analysis
+documentation should also record how missing responses were handled.</p>
 </div>
 </div>
 </div>
@@ -1743,12 +1725,12 @@ for, and what would you do with it?</p>
 </div>
 </div>
 </div>
-<div id="accordionSolution4" class="accordion challenge-accordion accordion-flush">
+<div id="accordionSolution3" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution4" aria-expanded="false" aria-controls="collapseSolution4">
-  <h4 class="accordion-header" id="headingSolution4"> Show me the solution </h4>
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
+  <h4 class="accordion-header" id="headingSolution3"> Show me the solution </h4>
 </button>
-<div id="collapseSolution4" class="accordion-collapse collapse" data-bs-parent="#accordionSolution4" aria-labelledby="headingSolution4">
+<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
 <div class="accordion-body">
 <p>Git. You would compare the current version of the script against
 yesterday’s version to see exactly what changed, and you could recover
@@ -1756,6 +1738,78 @@ the earlier version of the script (and re-generate the earlier figure)
 if needed. This doesn’t tell you which figure is scientifically correct
 - only documentation and re-analysis can establish that - but it does
 let you inspect and recover the change itself.</p>
+</div>
+</div>
+</div>
+</div>
+<div id="what-would-you-ask-for---and-what-would-you-do-next-6-min" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="what-would-you-ask-for---and-what-would-you-do-next-6-min" class="callout-inner">
+<h3 class="callout-title">What would you ask for - and what would you do
+next? (~6 min)</h3>
+<div class="callout-content">
+<p>Dr. Torres’s research assistant hands off this note along with the
+project folder (this is invented teaching material, not a real
+project):</p>
+<blockquote>
+<p>Cool Access LA survey analysis. Use <code>survey.csv</code> and
+<code>analysis.R</code> to make the chart in the report. Run it in R.
+Interview recordings are restricted; approved excerpts are included
+separately.</p>
+</blockquote>
+<p>With a partner:</p>
+<ol style="list-style-type: decimal">
+<li>Identify one missing connection between this note and the packet
+from <a href="making-research-checkable.html">Making Research
+Checkable</a> - the same kind of gap the “What connects to what?”
+question there asked about.</li>
+<li>Propose one specific improvement that would close it. If you don’t
+know a fact (like an exact software version), write an explicit
+placeholder for it (“record the R and package versions used here”)
+rather than inventing one.</li>
+<li>Explain what check that improvement would then make possible.</li>
+</ol>
+</div>
+</div>
+</div>
+<div id="accordionSolution4" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution4" aria-expanded="false" aria-controls="collapseSolution4">
+  <h4 class="accordion-header" id="headingSolution4"> Show me the solution </h4>
+</button>
+<div id="collapseSolution4" class="accordion-collapse collapse" data-bs-parent="#accordionSolution4" aria-labelledby="headingSolution4">
+<div class="accordion-body">
+<ol style="list-style-type: decimal">
+<li>Missing connection: the note doesn’t say which version of
+<code>survey.csv</code> produced the chart, or what software/package
+versions <code>analysis.R</code> needs. (No codebook is mentioned
+either, but that’s covered separately above.)</li>
+<li>Improvement: add a README entry that identifies the versions of both
+<code>survey.csv</code> and <code>analysis.R</code> (e.g. a dated
+filename or a Git commit reference), the instructions and the R and
+package versions needed to run the analysis, and the reported figure to
+compare against. Record unknown details as questions for the team and do
+not invent them.</li>
+<li>What it enables: with that recorded, a second analyst could rerun
+<code>analysis.R</code> against the named data version, in a matching
+environment, and compare the result to the report’s figure - a
+reproducibility check that the hand-off note alone doesn’t currently
+support. If the interview excerpts matter to the request, the documented
+access route is the thing to ask for, not the restricted recordings
+themselves.</li>
+</ol>
+<p><strong>Anticipated misconception</strong> (not yet observed in
+teaching): learners may suggest asking for the restricted interview
+recordings directly. Redirect to the documented access route - the
+reproducibility question here is about the survey analysis; the
+interview restriction is a separate openness boundary to recognize, not
+work around.</p>
+<p>The <a href="https://data.research.cornell.edu/data-management/sharing/readme/" class="external-link">README
+template</a> above is a useful reference for what a complete version of
+this README would look like once written down.</p>
 </div>
 </div>
 </div>
@@ -1815,14 +1869,14 @@ on <strong>Markdown</strong>, a lightweight plain-text formatting syntax
 that converts to HTML, PDF, and other formats</li>
 <li>
 <strong>Quarto</strong> – Supports multiple languages; also
-markdown-based</li>
+Markdown-based</li>
 <li>
 <strong>Jupyter Notebooks</strong> – The same Jupyter environment
 listed as an ELN above, used here for its other common purpose:
 combining live Python code with results and narrative for a written
 report</li>
 <li>
-<strong>HackMD</strong> – Collaborative markdown editor for
+<strong>HackMD</strong> – Collaborative Markdown editor for
 co-writing</li>
 <li>
 <strong>Overleaf</strong> – An online editor for
@@ -1920,6 +1974,9 @@ shorthand for the practice, not the point of the exercise.</p>
 </div>
 </div>
 </div>
+<p>The final episode turns these workflow improvements into service
+decisions: what check is useful, what its limits are, and who has the
+expertise and access to carry it out.</p>
 <div id="keypoints1" class="callout keypoints">
 <div class="callout-square">
 <i class="callout-icon" data-feather="key"></i>
@@ -1950,7 +2007,7 @@ any links that you are not going to use.
  -->
 </section></section><section id="aio-library-repro-role"><p>Content from <a href="library-repro-role.html">The Role of Libraries in Supporting Reproducibility</a></p>
 <hr>
-<p>Last updated on 2026-10-03 |
+<p>Last updated on 2026-12-22 |
 
         <a href="https://github.com/LibraryCarpentry/lc-reproducible-research/edit/main/episodes/library-repro-role.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -1990,6 +2047,10 @@ out</li>
 <section><h2 class="section-heading" id="why-libraries">Why Libraries?<a class="anchor" aria-label="anchor" href="#why-libraries"></a>
 </h2>
 <hr class="half-width">
+<p>The Tools episode matched workflow gaps to specific practices. This
+episode asks how a library can help put those improvements into
+practice, including who would carry out a check and what it would
+show.</p>
 <p>Libraries are well positioned to support reproducible research: many
 library services that already exist (open access support, research data
 management, documentation guidance) map directly onto what
@@ -1998,20 +2059,21 @@ reproducibility requires. For example, a funder now requiring a
 project’s data will be organized, stored, and shared) with a documented,
 shareable dataset is asking for exactly the kind of support research
 data services already provide for other reasons.</p>
-<p>As funders and journals begin to expect not only open but also
-reproducible research, libraries can expand their support. Librarians
-work across disciplines and with researchers at all career stages. This
-makes them key partners in promoting transparency and improving research
-workflows.</p>
+<p>Existing library work in documentation, research data management, and
+scholarly communication can be an entry point for reproducibility
+support. For a particular request, the question is which task the
+library has agreed to support and who has the expertise, capacity, and
+authorized access to do it.</p>
 </section><section><h2 class="section-heading" id="how-libraries-support-reproducibility">How Libraries Support Reproducibility<a class="anchor" aria-label="anchor" href="#how-libraries-support-reproducibility"></a>
 </h2>
 <hr class="half-width">
-<p>No single librarian is expected to do all of the following, and none
-of it is off-limits to a librarian who has the skills, authorized
-access, and service mandate for it. Depending on expertise, access, and
-capacity, library staff can teach a practice, implement it directly,
-collaborate with the research team, or bring in a specialist to assess
-it. Library staff can help by:</p>
+<p>The list below gives examples of possible services, not a checklist
+for an individual librarian or for every library. No single librarian is
+expected to do all of it, and none of it is off-limits to a librarian
+who has the skills, authorized access, and service mandate for it.
+Depending on expertise, access, and capacity, library staff can teach a
+practice, implement it directly, collaborate with the research team, or
+bring in a specialist to assess it. Library staff can help by:</p>
 <ul>
 <li>Raising awareness and offering training on reproducible research (a
 familiar entry point for many libraries, though designing good training
@@ -2024,9 +2086,9 @@ stages of a project</li>
 completeness, so someone - the researcher’s own team, or an
 appropriately skilled and authorized librarian - can rerun it later</li>
 <li>Advising on version control tools to track changes in code, data, or
-manuscripts, at whatever depth local skills support: pointing to a
-resource, troubleshooting hands-on, or referring to a research computing
-partner</li>
+drafts of a research report, at whatever depth local skills support:
+pointing to a resource, troubleshooting hands-on, or referring to a
+research computing partner</li>
 <li>Directly comparing versions of a committed script to identify
 exactly what changed, or helping restore a documented computing
 environment from a recorded lockfile - concrete technical tasks some
@@ -2041,15 +2103,16 @@ for it</li>
 <div id="which-service-applies-4-min" class="callout-inner">
 <h3 class="callout-title">Which service applies? (~4 min)</h3>
 <div class="callout-content">
-<p>Dr. Torres, from Cool Access LA in the previous two episodes, emails
-you: “My interview recordings have to stay in a secure, IRB-approved
-system for privacy reasons, but my funder is now asking for a
-<strong>reproducibility statement</strong> (a description of what
-someone would need in order to check or rerun the work, including any
-access limits). I have my analysis scripts and some scattered notes, but
-nothing written up in a way someone else could follow, and I don’t know
-where to start. What would you help me document first, and who would
-handle any decisions about access?”</p>
+<p>Go back to an earlier point in Cool Access LA, before the team has
+organized its documentation. Dr. Torres emails you: “My interview
+recordings have to stay in a secure, IRB-approved system for privacy
+reasons, but my funder is now asking for a <strong>reproducibility
+statement</strong> (a description of what someone would need in order to
+check or rerun the work, including any access limits). I have my
+analysis scripts and some scattered notes, but nothing written up in a
+way someone else could follow, and I don’t know where to start. What
+would you help me document first, and who would handle any decisions
+about access?”</p>
 <p>Which of the services listed above would you reach for first? Write
 your answer as a short three-line note: what you know, what’s missing,
 and the next action - including a specific check that would show whether
@@ -2069,10 +2132,11 @@ wouldn’t tell you.</p>
 the secure, IRB-approved system; the funder wants a reproducibility
 statement; Dr. Torres already has scripts and notes, but says herself
 that nothing is written up yet.</p>
-<p><strong>What’s missing</strong>: not the underlying materials - she
-has those - but a documented account of the data processing and analysis
-steps, organized clearly enough for another approved team member to
-follow. Start by looking at what her scripts and notes already cover
+<p><strong>What’s missing</strong>: a documented account of the data
+processing and analysis steps, organized clearly enough for another
+approved team member to follow. The email names recordings, scripts, and
+notes; it does not yet establish whether all the necessary materials are
+present. Start by looking at what her scripts and notes already cover
 before assuming a gap; the missing piece may be organization and
 explanation, not content from scratch. “Reproducible” does not require
 the recordings to leave the secure system or become public - that’s an
@@ -2107,8 +2171,9 @@ and their IRB protocol.</p>
 one above, not in addition - both fit the same four minutes):
 Dr. Torres’s collaborator can’t recreate the software setup needed to
 rerun the analysis on a new machine. What service or partner would you
-point them to, and what specific check would confirm whether it’s
-fixed?</p>
+point them to, and what specific check would confirm whether it’s fixed?
+Include who would perform the check, what it would show, and what it
+would still leave untested.</p>
 </div>
 </div>
 </div>
@@ -2125,12 +2190,13 @@ actual cause, and that’s a documentation gap you can help close. Where a
 librarian has the skills, the concrete check is comparing the recorded
 package versions (e.g. in a lockfile) against what’s actually installed
 on the collaborator’s machine, noting exactly which versions differ.
-That comparison shows whether the <em>environment</em> now matches
-what’s recorded - it does not by itself confirm the analysis reproduces;
-that still needs an actual rerun once the environment is fixed. If
-rebuilding the environment itself needs expertise beyond what’s locally
-available, refer the researcher to research computing or an appropriate
-IT partner.</p>
+That comparison shows whether the package versions you checked match the
+record. It does not show that the R version or other computing
+conditions match, and it does not confirm the analysis reproduces. Those
+need further checks and a rerun once the setup is fixed. If rebuilding
+the environment itself needs expertise beyond what’s locally available,
+refer the researcher to research computing or an appropriate IT
+partner.</p>
 </div>
 </div>
 </div>
@@ -2154,7 +2220,11 @@ library can go with version-control or environment-management tasks
 varies a lot by staffing - some libraries have people who do this
 hands-on, others rely on training up existing staff or partnering with a
 research computing group. Neither is the “correct” level; the point is
-knowing which one describes your library.</p>
+knowing which one describes your library. A complete answer names one
+specific task the learner’s library could support and gives a reason
+based on expertise, capacity, or authorized access. Naming a partner or
+a service boundary is also a good answer when direct support is not
+available.</p>
 </div>
 </div>
 </div>
@@ -2164,10 +2234,11 @@ knowing which one describes your library.</p>
 <p>Recall the consultation flow from the Introduction: identify what
 needs checking, find the materials and decisions behind it, plan and
 attempt a scoped check, and agree a next action - whether the attempt
-was blocked by a gap or completed. Every exercise in this lesson - the
-packet-connection and README questions, the Git scenario, the
-qualitative-auditability question, and the two scenarios above - has
-been one pass through that same flow.</p>
+was blocked by a gap or completed. The packet-connection and README
+questions, the Git scenario, the qualitative-auditability question, and
+the service-choice scenario practice parts of this process: identifying
+a gap, proposing an improvement, or planning a check. They do not ask
+you to perform the checks themselves.</p>
 <div class="codewrapper sourceCode" id="cb1">
 <h3 class="code-label">MERMAID<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
@@ -2231,6 +2302,9 @@ points (awareness, documentation) to more specialized, technical
 services (version control, environment comparisons) - which level a
 given library offers depends on staffing and expertise, not a fixed rule
 about what librarians do or don’t do</li>
+<li>For each request, agree on a specific check, who can carry it out,
+and what its result would and would not establish. A scoped check does
+not make the library responsible for the research conclusions</li>
 <li>Reproducibility support builds on existing library expertise in
 research data and scholarly communication</li>
 </ul>
@@ -2268,7 +2342,7 @@ any links that you are not going to use.
         <p>Materials licensed under <a href="LICENSE.html">CC-BY 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/" class="external-link">sandpaper (0.21.3)</a>, <a href="https://github.com/carpentries/pegboard/tree/" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/" class="external-link">varnish (1.1.4)</a></p>
 		</div>
 		</footer>
 </div> <!-- / div.container -->
@@ -2291,8 +2365,8 @@ any links that you are not going to use.
   "url": "https://LibraryCarpentry.github.io/lc-reproducible-research/aio.html",
   "identifier": "https://LibraryCarpentry.github.io/lc-reproducible-research/aio.html",
   "dateCreated": "2023-08-16",
-  "dateModified": "2026-12-08",
-  "datePublished": "2026-12-08"
+  "dateModified": "2026-12-22",
+  "datePublished": "2026-12-22"
 }
 
   </script><script>
